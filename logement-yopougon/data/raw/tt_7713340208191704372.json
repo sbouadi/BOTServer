@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713340208191704372",
+ "source_url": "https://www.tiktok.com/@alainzegbehi10/video/7713340208191704372",
+ "url": "https://www.tiktok.com/@alainzegbehi10/video/7713340208191704372",
+ "platform": "TikTok",
+ "uploader": "alainzegbehi10",
+ "upload_date": "20261128",
+ "duration": 124,
+ "description": "Alain zegbehi vous présente une 3 pièces 210 mille au premier étage yopougon texaco visite 5000 Mille infos 0767082208/0501744553",
+ "transcript": "Ok, salut salut c'est Alain Zébéi ou MF Eviteur. Je vous présente ici une trois pièces 210 000. Voilà, y'a l'eau, y'a le balcon qui est là. Voilà. Habitare, habitare le premier décembre. Nouvelle année, nouvelle maison. Nouvelle année, nouvelle maison. Rien n'a dit. Rien n'a dit. Il y'a déjà l'eau. Il y'a déjà l'eau, il reste au courant. Ça peut éviter le bruit que on a dit le premier décembre. Mais les Ivariens, il y'a de la cuisine. C'est 210 000. 210 000. Ça c'est budget bété. 210 000. Bonne maison ici. Il y'a l'eau les gars. Il y'a l'eau. L'eau est là. L'eau est là. Il y'a déjà l'eau. Bonne maison. 210 000. Oui. Nouvelle position jamais habité. Passer la bianderie ici. Oui. Nouvelle position jamais habité. Voilà. Regardez pour la cuisine. Regardez pour la cuisine. Oui. Bonne maison. Bonne maison. Bonne maison. Regardez. Voilà. Trois douches. Oui. Habitare le premier décembre. Nouvelle position. Il y'a déjà qu'au deuxième étage. Trois douches. Les plaquettes seront bien placées. Voilà. Rien a dit. Rien a dit. Oui. Vous voyez la douche encore. Passer nos douches. Et dites toutes les chansons autonomes. 110 000. 210 000 éloignées. 220 000 éloignées. Regardez pour la station principale. Bonne maison. Vous voyez. Très peu prenie de trois places. Vous qui trouvez au plateau. Quatre points n'est pas loin de vous. Voilà. Regardez. Vous voyez. Voilà. Bonne chez le salon. Allez-y. Toujours votre aimer. Merci. Dans les voies de vie à Jésus.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713340208191704372.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Texaco",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 210000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": 5000,
+  "equipements": [
+   "balcon",
+   "eau"
+  ],
+  "resume": "Location d'un 3 pièces au premier étage à Yopougon Texaco à 210 000 F, visite 5 000 F, avec balcon et eau, logement neuf jamais habité selon l'audio. Contacts indiqués dans la légende.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

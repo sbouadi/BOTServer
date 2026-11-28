@@ -51,32 +51,12 @@
   "tries": 1,
   "last_error": "DownloadError: ERROR: [TikTok] 7711650315518430484: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
  },
- "https://www.tiktok.com/@annilove225/video/7711801247963041076": {
-  "tries": 1,
-  "last_error": "DownloadError: ERROR: [TikTok] 7711801247963041076: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
- },
- "https://www.tiktok.com/@annilove225/video/7711696390883249409": {
-  "tries": 1,
-  "last_error": "DownloadError: ERROR: [TikTok] 7711696390883249409: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
- },
- "https://www.tiktok.com/@annilove225/video/7711680091599752468": {
-  "tries": 1,
-  "last_error": "DownloadError: ERROR: [TikTok] 7711680091599752468: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
- },
- "https://www.tiktok.com/@annilove225/video/7711651399137840390": {
-  "tries": 1,
-  "last_error": "DownloadError: ERROR: [TikTok] 7711651399137840390: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
- },
- "https://www.tiktok.com/@gnali.olivier/video/7711704924194704647": {
-  "tries": 1,
-  "last_error": "DownloadError: ERROR: [TikTok] 7711704924194704647: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
- },
  "https://www.tiktok.com/@aboufofana0759/video/7712541251073035540": {
   "tries": 3,
   "last_error": "DownloadError: ERROR: [TikTok] 7712541251073035540: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
  },
- "https://www.tiktok.com/@alainzegbehi10/video/7713177214208003329": {
+ "https://www.tiktok.com/@aboufofana0759/video/7713296817164782869": {
   "tries": 1,
-  "last_error": "DownloadError: ERROR: [TikTok] 7713177214208003329: Unable to download webpage: Failed to perform, curl: (35) TLS connect error: error:10000438:SSL routines:OPENSSL_internal:TLSV1_ALERT_INTERNAL_ERROR. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. (caused by SSLError('Fai"
+  "last_error": "DownloadError: ERROR: [TikTok] 7713296817164782869: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
  }
 }

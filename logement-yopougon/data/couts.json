@@ -472,11 +472,11 @@
    "cout_usd": 0.4237
   },
   "lecture": {
-   "appels": 55,
-   "jetons_entree": 165745,
-   "jetons_sortie": 13165,
+   "appels": 76,
+   "jetons_entree": 233506,
+   "jetons_sortie": 18046,
    "recherches_web": 0,
-   "cout_usd": 0.0232
+   "cout_usd": 0.0324
   }
  }
 }

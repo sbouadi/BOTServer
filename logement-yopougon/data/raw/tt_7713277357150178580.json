@@ -1,0 +1,33 @@
+{
+ "id": "tt_7713277357150178580",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713277357150178580",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713277357150178580",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 107,
+ "description": "🏠 PLUSIEURS STUDIOS NEUFS À LOUER – YOPOUGON NIANGON SUD 🔥 📍 Localisation : Niangon Sud, Centre Social, après le collège Germinal. ✨ Nouvelle construction ! 💰 Loyer mensuel : 70.000 F CFA 📌 Conditions : 6 mois + 40.000 F 👀 Visite : 5.000 F 🛠️ NB : Studios en finition, disponibles pour décembre. 🔥 CHAP CHAP ! Réservez dès maintenant pour ne pas rater cette opportunité ! 📞 WhatsApp ou appel : 0767644618 #Yopougon #Niangon #CentreSocial #StudioÀLouer #LocationAbidjan ",
+ "transcript": "Tout nouveau, tout beau, belle maison, nouveau esprit, voilà la douche qui est là, la vie de l'anopée, tous les sanitaires ont commencé à poser deux jours là. Tout est là, tout nouveau, tout beau. Studio 70 000 francs de nouvelles, construction et chamelle, on peut habiter, il n'y a pas un science esprit ici. Il y a aller, ça c'est la chambre. Gaia chambre, voilà côté placard, ici c'est le placard, il y a aller la chambre, admirer un peu. Gaia chambre, là c'est la chambre, oh le studio, la déventure, somme sociale, c'est d'après lui, il est intéressé, appellement, on peut s'attendre sur les conditions. Non, il n'est pas compliqué.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713277357150178580.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon Sud",
+  "type": "studio",
+  "pieces": 1,
+  "loyer": 70000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": 6,
+  "frais_agence": 40000,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Plusieurs studios neufs en finition à louer à Niangon Sud (Centre Social, après le collège Germinal), loyer 70 000 F/mois, 6 mois à payer + 40 000 F de frais d'agence, visite 5 000 F, disponibles pour décembre, contact WhatsApp/appel 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

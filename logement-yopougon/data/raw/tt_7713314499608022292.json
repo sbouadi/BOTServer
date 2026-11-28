@@ -1,0 +1,35 @@
+{
+ "id": "tt_7713314499608022292",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713314499608022292",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713314499608022292",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 149,
+ "description": "🏠 GRAND STUDIO AVEC BALCON À LOUER 🔥 📍 Yopougon Niangon, voie d'Azito vers les logements sociaux. ✅ 1er étage ✅ Balcon ✅ Bordure de voie secondaire ✅ Accès très facile 💰 Loyer : 65.000 F 📌 Conditions : 5 mois + 10.000 F eau + 40.000 F apporteurs 👀 Visite : 5.000 F 📞 WhatsApp : 0767644618 #Yopougon #Niangon #StudioALouer #LocationAbidjan #ImmobilierCI",
+ "transcript": "Some said that I'm blind, no be my way There's nobody like you I gave you my heart, then you throw away Yeah, yeah, I can't believe it Not a person with a trance in a snowy play-play Yeah, yeah, girl I go tight for your body Get me, I go fight anybody Let me back away, go try me, then go soldier Cause they're more like girls, they're no saviors Yeah, yeah, girl I go tight for your body Get me, I go fight anybody Let me back away, go try me, then go soldier Cause they're more like girls, they're no saviors If not fight, I go fight for you Yeah, yeah, and I don't mind If not to cry, I go cry for you Yeah, yeah, I don't care if they're to die This is reality The reality That's what I did in the play Yeah, yeah, she get them Chinella Fendi Geragamo Bentley Lamborghini Benzì She get the same life and my pocket empty Yeah, it's not just a hustler Ain't I want just a hustler Fight anybody Let me back away, go try me, then go soldier Fight anybody They're no saviors",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713314499608022292.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon",
+  "type": "studio",
+  "pieces": 1,
+  "loyer": 65000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": 5,
+  "frais_agence": 40000,
+  "frais_visite": 5000,
+  "equipements": [
+   "balcon"
+  ],
+  "resume": "Grand studio avec balcon à louer au 1er étage à Niangon, voie d'Azito vers les logements sociaux. Loyer 65 000 F, conditions 5 mois + 10 000 F eau + 40 000 F apporteurs, visite 5 000 F. Contact WhatsApp 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

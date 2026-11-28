@@ -1,0 +1,35 @@
+{
+ "id": "tt_7711680091599752468",
+ "source_url": "https://www.tiktok.com/@annilove225/video/7711680091599752468",
+ "url": "https://www.tiktok.com/@annilove225/video/7711680091599752468",
+ "platform": "TikTok",
+ "uploader": "annilove225",
+ "upload_date": "20261124",
+ "duration": 132,
+ "description": "Duplex à louer 7 pièces Yopougon ananeraie juste en face du collège la sorbonne bien placé en bordure de route  Loyer: 500.000f  Contact: 0767314212 #villa #duplex #appartement #villaalouer #standing ",
+ "transcript": "très très très grand avec garage. Voilà. Parce que là maintenant qu'elle a ta vie qui est intéressée, viens pour ça rapidement. C'est une 7 pièces. Voilà c'est une 7 pièces. Très très très propre. Y a absolument rien. Admire le salon. Très très gros salon. Très très grand salon. Y a absolument rien à dire. Dès que tu payes, tu commences à dormir rapidement. Voilà les travaux de réhabilitation c'est superment bien fait, superment vaste. Y a absolument rien à dire. Y a absolument rien à dire. Voilà c'est une chambre autonome. Excusez-moi un peu pour le bazaar. Excusez-moi un peu pour le truc. Voilà ouai non. Voilà y a un peu de barrage dedans. Voilà. Donc bah c'est ça qu'elle a. C'est très très propre. Connaisseur qu'on est. Connaisseur qu'on est. Voilà c'est une douche ici. C'est superment propre. Y a absolument rien à dire. Voilà c'est la courrière. Voilà c'est la courrière qu'elle a. C'est superment grand. Elle a fait des travaux de réhabilitation. Très très vaste. Y a absolument rien à dire pour les escaliers rapidement. C'est ça qu'elle a. Ça ne tue pas hein. C'est 500 000. 500 000. C'est une 7 pièces. Voilà c'est une 7 pièces. Ça ne tue pas. Bonne chose ne tue jamais. Bonne chose ne tue jamais. T'as vu qu'elle t'intéressait. Viens pour ça rapidement. Ça tue pas. Voilà y a plusieurs potes. Admirez-vous même. Voilà y a des potes qui sont fermées. On peut pas rentrer. Voilà mais t'intéressé. Viens rapidement. On va visiter. Viens rapidement. On va visiter. C'est ça qu'elle a. Très très bien fait. Y a absolument rien à dire. Très très bien fait. Y a absolument rien à dire. T'as vu qu'elle t'intéressait. Viens pour ça rapidement. Voilà ça tue pas. Merci.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7711680091599752468.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Ananeraie",
+  "type": "duplex",
+  "pieces": 7,
+  "loyer": 500000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "garage"
+  ],
+  "resume": "Duplex de 7 pièces à louer à Yopougon Ananeraie, en face du collège la Sorbonne, en bordure de route. Loyer 500 000 F. Contact 0767314212. Logement décrit comme grand, propre et récemment réhabilité, avec garage et une chambre autonome.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

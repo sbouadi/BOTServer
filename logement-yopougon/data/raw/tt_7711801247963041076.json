@@ -1,0 +1,35 @@
+{
+ "id": "tt_7711801247963041076",
+ "source_url": "https://www.tiktok.com/@annilove225/video/7711801247963041076",
+ "url": "https://www.tiktok.com/@annilove225/video/7711801247963041076",
+ "platform": "TikTok",
+ "uploader": "annilove225",
+ "upload_date": "20261124",
+ "duration": 76,
+ "description": "Résidence disponible Yopougon ananeraie juste dans le dos du groupe Hambol au 2ème étage bien placé  20.000f par jour  Nb: nous prenons que des clients pour minimum 7 jours  Contact: 0767314212 #airbnb #hoteldeluxe #apprtement #ananeraie #maisonalouer ",
+ "transcript": "Les belles opportunités ont des hommes qui n'agressent, voilà c'est chez le détecteur des pépites qui m'oubliaient, mais c'est joli maison, mais c'est une maison full option, mais c'est hostending, mais c'est fermement dormi, mais c'est jasomeil, mais c'est trop de choses. Voilà, c'est une magnifique résidence qui est disponible au niveau du Yopugon à l'anére, juste dans le dos du groupe Enbol. Voilà, t'as vu t'intéresser, viens pour ça rapidement. Admire pour vous même la qualité photo, c'est superément bien fait, superément décoré, y'a absolument rien à dire. Voilà, ça offre de 20 000 francs seulement par jour, 20 000 francs seulement par jour, c'est magnifique appartement, c'est superément bien fait, y'a absolument rien à dire. Voilà, à partir d'une semaine, à partir d'une semaine, ici on ne fait pas 2 jours, on ne fait pas 3 jours, on ne fait pas 4 jours, ça a parti d'une semaine minimum 7 jours. Voilà, c'est superément bien fait, t'as vu, j'ai intéressé, viens pour ça rapidement, vas-y la cuisine derrière. Bien d'anis, y'a absolument rien à dire, dès que tu payes, tu dors. Voilà, souvent un important échange de cas de vie. Voilà, tu veux trop plus t'acheter, tu veux trop plus ton mari, viens rapidement dans cette résidence. Voilà, t'es pour ça pour 7 jours seulement, elle est plus très abordable. 20 000 francs seulement par jour, t'as vu, t'as intéressé, appelle rapidement le numéro en description. Merci.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7711801247963041076.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Ananeraie",
+  "type": null,
+  "pieces": null,
+  "loyer": 20000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "full option"
+  ],
+  "resume": "Location meublée au 2ème étage à Ananeraie (Yopougon), près du groupe Hambol, à 20 000 F par jour, minimum 7 jours. Contact indiqué dans la description.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

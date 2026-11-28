@@ -1,0 +1,33 @@
+{
+ "id": "tt_7713275311051361542",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713275311051361542",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713275311051361542",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 107,
+ "description": "🏠 PLUSIEURS STUDIOS NEUFS À LOUER – YOPOUGON NIANGON SUD 🔥 📍 Localisation : Niangon Sud, Centre Social, après le collège Germinal. ✨ Nouvelle construction ! 💰 Loyer mensuel : 70.000 F CFA 📌 Conditions : 6 mois + 40.000 F 👀 Visite : 5.000 F 🛠️ NB : Studios en finition, disponibles pour décembre. 🔥 CHAP CHAP ! Réservez dès maintenant pour ne pas rater cette opportunité ! 📞 WhatsApp ou appel : 0767644618 #Yopougon #Niangon #CentreSocial #StudioÀLouer #LocationAbidjan ",
+ "transcript": "Tout nouveau, tout beau. Nouvelle année. Nouvelle maison. Nouveau esprit. Tout nouveau ici. Voilà, nous sommes à Rio Poubon, nous avons su. Sans social, on est le caquien. Voilà, la maison n'est jamais loin. La maison n'est jamais loin. Sans social, on est le caquien. Nouvelle s'appartement à Rio. Il n'y a pas d'excuse, on s'amuse, on s'amuse. Ici, il y en a qui raskent là. Voilà, on est le commune des Manchins. Donc, il faut que j'y t'aille. Il y a d'autres. À tout ça, il faut qu'il chérisse, on m'a l'affaire, qu'il y en a qui vont mettre le plancher. Il n'y a pas d'essence, il y a d'autres. Il y a d'autres. Il y a d'autres. Il y a d'autres. Il y a d'autres.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713275311051361542.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon Sud",
+  "type": "studio",
+  "pieces": 1,
+  "loyer": 70000,
+  "caution": null,
+  "avance": 40000,
+  "agence": null,
+  "mois_a_payer": 6,
+  "frais_agence": null,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Plusieurs studios neufs en finition à louer à Niangon Sud, Centre Social, après le collège Germinal, disponibles pour décembre. Loyer 70 000 F, 6 mois + 40 000 F, visite 5 000 F. Contact WhatsApp 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

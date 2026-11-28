@@ -1,0 +1,33 @@
+{
+ "id": "tt_7713276203922115860",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713276203922115860",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713276203922115860",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 107,
+ "description": "🏠 PLUSIEURS STUDIOS NEUFS À LOUER – YOPOUGON NIANGON SUD 🔥 📍 Localisation : Niangon Sud, Centre Social, après le collège Germinal. ✨ Nouvelle construction ! 💰 Loyer mensuel : 70.000 F CFA 📌 Conditions : 6 mois + 40.000 F 👀 Visite : 5.000 F 🛠️ NB : Studios en finition, disponibles pour décembre. 🔥 CHAP CHAP ! Réservez dès maintenant pour ne pas rater cette opportunité ! 📞 WhatsApp ou appel : 0767644618 #Yopougon #Niangon #CentreSocial #StudioÀLouer #LocationAbidjan ",
+ "transcript": "C'était ma bonne épidémie, c'est magnifique, bien joli Tout ce qui faut dire tout donner, mais ça dévole Elle est métro, nous ferons marquer Je n'ai jamais se caché, battre la file à vélové C'est quand y'a les jambes ou on sait pas qui est qui là C'est la lève, on m'embrassez Ah ça m'arrange pas, j'ai pas l'air d'un situs Tiens, dis que j'ai fais exprès Tu es que je m'effortons sur Facebook Elle vient pour m'entraîner, je t'aime Tiens, elle voulait que tout le pays sache Quelle est ta monnaie là, c'est d'être au Yiriré Faut pas tu vas m'élever Mais non, ça suffit Tu as qu'un problème C'est pas ton souci Est-ce que tout le monde est obligé De savoir que tu es ma peau Si on t'a sa pouloute, là ça perd quoi Tu n'es pas ma seule pétite Tu n'es pas ma seule pétite Tu n'es pas ma seule, tu n'es pas ma seule",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713276203922115860.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon Sud",
+  "type": "studio",
+  "pieces": 1,
+  "loyer": 70000,
+  "caution": null,
+  "avance": 40000,
+  "agence": null,
+  "mois_a_payer": 6,
+  "frais_agence": null,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Plusieurs studios neufs en finition à louer à Niangon Sud, Centre Social, après le collège Germinal, disponibles pour décembre. Loyer 70 000 F, 6 mois + 40 000 F, visite 5 000 F. Contact WhatsApp 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

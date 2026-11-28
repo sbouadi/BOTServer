@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713275204012608789",
+ "source_url": "https://www.tiktok.com/@annilove225/video/7713275204012608789",
+ "url": "https://www.tiktok.com/@annilove225/video/7713275204012608789",
+ "platform": "TikTok",
+ "uploader": "annilove225",
+ "upload_date": "20261128",
+ "duration": 63,
+ "description": "02 pièces 150 mil Yopougon ananeraie Coopec en bordure de route residence habitation et bureau passe bien placé en bordure  Contact: 0767314212 #maisonalouer #appartement #immobilier #locationmaison #ananeraie ",
+ "transcript": "Je lui dis toujours toujours le même de tes têtes, des têtes imobilières, jolie d'autres pièces, de nouvelles constructions. Moi c'est la même qui est là, la même reste, le bonheur, y a absolument rien à dire. Jolie d'autres pièces de science et de France et pas, y a absolument rien à dire, la nouvelle construction au niveau de copèques anirées, copèques anirées au feu, c'est très très propre, y a absolument rien à dire. Très très belle maison, tu perds ton dos, et là maintenant qu'elle a, c'est propre, y a absolument rien à dire. 2 pièces, 5,50 francs seulement, dès que tu payes, tu prends tes clousiers au premier étage. Voilà, au premier étage, y a absolument rien à dire. Y a absolument rien à dire, c'est très très propre, la maison restit, la maison restit. Ouah, sur le premier étage, 5,50 francs seulement, y a absolument rien à dire. Y a absolument rien à dire. Voilà, y a la cuisine, très belle cuisine, y a absolument rien à dire. Et dès que tu payes, tu dors. Merci.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713275204012608789.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Ananeraie",
+  "type": "2 pièces",
+  "pieces": 2,
+  "loyer": 150000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "cuisine",
+   "placards intégrés"
+  ],
+  "resume": "Location d'un 2 pièces à Ananeraie (Yopougon), en bordure de route, à 150 000 F, logement utilisable aussi comme bureau, bien entretenu, au premier étage. Contact indiqué : 0767314212.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}
