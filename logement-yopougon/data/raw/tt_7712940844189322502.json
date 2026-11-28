@@ -1,0 +1,33 @@
+{
+ "id": "tt_7712940844189322502",
+ "source_url": "https://www.tiktok.com/@jean.baptiste.ngu208/video/7712940844189322502",
+ "url": "https://www.tiktok.com/@jean.baptiste.ngu208/video/7712940844189322502",
+ "platform": "TikTok",
+ "uploader": "jean.baptiste.ngu208",
+ "upload_date": "20261127",
+ "duration": 140,
+ "description": "#YOPOUGON MAMI ADJOUA      PLUSIEURS APPARTEMENT LUXUEUX DE DIFFÉRENTS PRIX DISPONIBLE NOUVELLE CONSTRUCTION👷🚜 TRÈS ACCESSIBLE, TOUT LES PIÈCES SONT GRANDES  LOYER 210.000 , 200.000, 190.000 , 175000 NB sur le même bâtiment ☎ 0788393888 📞 0575303446 WhatsApp",
+ "transcript": "La distance n'est même pas normale Je peux même pas te check ça me fait mal Je suis dans un tourbillon infernal Mande tous ces connards Tout ce qu'ils vont faire c'est banal Je voulais qu'ils soient ma baby mama Je voulais pas jouer, je voulais pas jouer Adios, hey 70's, no sleep Missing you, lady Are you coming home, baby Adios, hey 70's, no sleep Missing you, lady Are you coming home, baby",
+ "ocr": [],
+ "thumb": "thumbs/tt_7712940844189322502.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Mami Adjoua",
+  "type": null,
+  "pieces": null,
+  "loyer": 175000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [],
+  "resume": "Plusieurs appartements neufs de différents prix à Mami Adjoua, Yopougon, en nouvelle construction, loyers de 210 000, 200 000, 190 000 et 175 000 F selon les logements du même bâtiment. Contacts : 0788393888 et 0575303446 (WhatsApp).",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

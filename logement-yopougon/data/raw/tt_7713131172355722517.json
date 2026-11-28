@@ -1,0 +1,35 @@
+{
+ "id": "tt_7713131172355722517",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713131172355722517",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713131172355722517",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 90,
+ "description": "🔥🔥 CESSION RAPIDE RAPIDE ! 🔥🔥 🏠 3 PIÈCES EN CESSION – COCODY ANGRE 8ᵉ TRANCHE 📍 Très bien situé en bordure de voie, derrière KFC. 🏢 Au 1er étage. 💰 Loyer : 230.000 F CFA 💵 Prix de cession : 2.900.000 F CFA K.O ✅ Aucun mois d'agence ! ✅ Visite gratuite ! 🚨 OPPORTUNITÉ À SAISIR RAPIDEMENT ! Premier arrivé, premier servi ! 📞 WhatsApp ou appel : 0767644618 #CessionImmobiliere #CocodyAngre #Angre8eTranche #LocationAbidjan #ImmobilierCI",
+ "transcript": "A MISTER",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713131172355722517.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "cession",
+  "commune": "Cocody",
+  "quartier": "Angré 8e tranche",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 230000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": 0,
+  "frais_visite": 0,
+  "equipements": [
+   "climatiseur"
+  ],
+  "resume": "Cession d'un 3 pièces au 1er étage à Cocody Angré 8e tranche, derrière KFC, loyer 230 000 F, prix de cession 2 900 000 F, aucun mois d'agence, visite gratuite. Contact WhatsApp/appel 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

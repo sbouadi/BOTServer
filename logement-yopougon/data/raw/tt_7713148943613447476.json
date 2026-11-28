@@ -1,0 +1,39 @@
+{
+ "id": "tt_7713148943613447476",
+ "source_url": "https://www.tiktok.com/@gkimmobilier72/video/7713148943613447476",
+ "url": "https://www.tiktok.com/@gkimmobilier72/video/7713148943613447476",
+ "platform": "TikTok",
+ "uploader": "gkimmobilier72",
+ "upload_date": "20261128",
+ "duration": 44,
+ "description": "🏡 STUDIO MODERNE STAFFÉ À LOUER – DEÏDO, ÉCOLE PUBLIQUE Vous recherchez un logement moderne, confortable et idéalement situé à Douala ? Découvrez ce beau studio staffé situé du côté de Deïdo, École Publique, dans un environnement accessible et pratique. ✨ Les caractéristiques : - Studio moderne et bien aménagé - 2 balcons - Chauffe-eau - Parking pour motos - Emplacement stratégique 💰 Loyer mensuel : 150k (légèrement négociable). 📌 Conditions de location : - Minimum 8 mois de loyer + 2 mois de caution, soit 10 mois au total. - Possibilité de négocier légèrement le prix du loyer. #locationdouala #studioalouer  #deido  #immobiliercameroun  #gkimmobilier ",
+ "transcript": ".org",
+ "ocr": [
+  "tTdi0 Déido"
+ ],
+ "thumb": "thumbs/tt_7713148943613447476.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Douala",
+  "quartier": "Deïdo",
+  "type": "studio",
+  "pieces": null,
+  "loyer": 150000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": 8,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "chauffe-eau",
+   "2 balcons",
+   "parking pour motos"
+  ],
+  "resume": "Studio moderne et staffé à louer à Deïdo, près de l'École Publique, à Douala. Loyer de 150 000 F par mois (légèrement négociable), minimum 8 mois de loyer plus 2 mois de caution, soit 10 mois au total.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

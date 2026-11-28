@@ -1,0 +1,33 @@
+{
+ "id": "tt_7713177308118387969",
+ "source_url": "https://www.tiktok.com/@paul.rochel.loba/video/7713177308118387969",
+ "url": "https://www.tiktok.com/@paul.rochel.loba/video/7713177308118387969",
+ "platform": "TikTok",
+ "uploader": "paul.rochel.loba",
+ "upload_date": "20261128",
+ "duration": 179,
+ "description": "Mise en location d'une 2 pièces avec une deuxième chambrette sous forme de 3 pièces. Lieu: Yopougon niangon carrefour Boby au 1er étage. Loyer: 90.000f Visite:5000f Contact:0711489393",
+ "transcript": "J'entends ta voix au tèche",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713177308118387969.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon carrefour Boby",
+  "type": "2 pièces",
+  "pieces": 2,
+  "loyer": 90000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Location d'une 2 pièces avec une deuxième chambrette (présentée comme 3 pièces) au 1er étage à Niangon carrefour Boby, Yopougon, loyer 90 000 F, frais de visite 5 000 F. Contact 0711489393.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

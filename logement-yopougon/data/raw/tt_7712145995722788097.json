@@ -1,0 +1,36 @@
+{
+ "id": "tt_7712145995722788097",
+ "source_url": "https://www.tiktok.com/@annilove225/video/7712145995722788097",
+ "url": "https://www.tiktok.com/@annilove225/video/7712145995722788097",
+ "platform": "TikTok",
+ "uploader": "annilove225",
+ "upload_date": "20261125",
+ "duration": 67,
+ "description": "Magasin à louer Yopougon Niangon nord pharmacie cité verte disponible vide bien placé en bordure de route principale  Loyer: 500.000f  Pats de porte : 3.000.000f plus 2 mois caution 2 mois avance 1 mois agence  Nb:  le potentiel client doit verser 10% du prix de pats de porte  au apporteur d’affaires #magasin #entropot #venteenligne #restaurant #boncoin ",
+ "transcript": "Le même détecteur des pépites immobilières, c'est un joli magasin qui est très vaste, très grand, il n'y a absolument rien à dire. J'ai envie d'intéresser, viens pas ça rapide de moi, c'est pas beaucoup, pas de problème, il y a trois plaques seulement. Trois plaques loyers, 500 000, c'est superément vaste, il n'y a absolument rien à dire. Au niveau de Yopugon, c'était VETS. Voici l'arrière, voilà ça dans la boutique aguerre. Si tu as envie d'intéresser, viens pas ça rapide de moi, regarde, il y a des spits qui sont déjà installés. Il y a deux spits qui sont installés, c'est superment propre, absolument rien à dire. 500 000 francs de l'émotion, pas de problème, trois millions. Deux mois de cushion, deux mois d'avance, et moi, allusion. Ça c'est le truc, le bureau, il y a rien qu'il m'a tout aussi installé. Parce que la douche qui est là, c'est très propre, rien à dire. Non, non de la mosquée, rame, superément bien placée. Si tu viens d'expliquer là, c'est superément bien fait. Voilà, tu as vu d'intéressant. Viens dans ton magasin, rapide de moi, ça n'y va pas durer. Le loyer mensuel, c'est 500 000 francs seulement. Tu as vu, appellent rapide de moi le numéro en description. Merci.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7712145995722788097.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon Nord",
+  "type": "commercial",
+  "pieces": null,
+  "loyer": 500000,
+  "caution": 1000000,
+  "avance": 1000000,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "douche",
+   "bureau"
+  ],
+  "resume": "Magasin à louer à Yopougon Niangon Nord (cité verte, pharmacie), vide et disponible, en bordure de route principale. Loyer 500 000 F par mois, pas-de-porte 3 000 000 F, 2 mois de caution, 2 mois d'avance, 1 mois d'agence. Le client potentiel doit verser 10% du pas-de-porte à l'apporteur d'affaires.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

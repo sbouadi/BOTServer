@@ -1,0 +1,43 @@
+{
+ "id": "tt_7712988874967878933",
+ "source_url": "https://www.tiktok.com/@alainzegbehi10/video/7712988874967878933",
+ "url": "https://www.tiktok.com/@alainzegbehi10/video/7712988874967878933",
+ "platform": "TikTok",
+ "uploader": "alainzegbehi10",
+ "upload_date": "20261127",
+ "duration": 44,
+ "description": "Alain zegbehi vous proposons une villa duplex de 10 pièces sise à Cocody Angré 8eme Tranche à la cité caféier 8 en bordure de voie principale, composée de : * 4 séjours, * 5 chambres autonomes avec des placards, *  1 bureau, * 1 cuisine avec des rangements, * 1 parking interne de 4 véhicules et possibilité de parking en devanture, * 1 salle à manger, * 1 cour. Idéal pour des bureaux. Loyer mensuel 2 500 000 FCFA. Visite 10 mille infos 0767082208/0501744553",
+ "transcript": "On va briller, jusqu'au bout, jamais diviser Chacun son style mais le but est unique tu as pigé On avance en se retournée sans jamais hésiter Le succès nous attend et prêt à tout donner Ça va vite mais on garde le con, on garde le con On joue notre propre rôle, laisse-le nous voir perdre la boussole",
+ "ocr": [],
+ "thumb": "thumbs/tt_7712988874967878933.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Cocody",
+  "quartier": "Angré 8ème Tranche",
+  "type": "villa",
+  "pieces": 10,
+  "loyer": 2500000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": 10000,
+  "equipements": [
+   "4 séjours",
+   "5 chambres autonomes avec placards",
+   "1 bureau",
+   "1 cuisine avec rangements",
+   "parking interne de 4 véhicules",
+   "parking en devanture possible",
+   "1 salle à manger",
+   "1 cour",
+   "bureau comme habitation"
+  ],
+  "resume": "Villa duplex de 10 pièces à louer à Angré 8ème Tranche (cité Caféier 8, bordure de voie principale), loyer mensuel 2 500 000 FCFA, visite 10 000 F, idéale pour bureaux.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "tt_7713183040133975314",
+ "source_url": "https://www.tiktok.com/@toure.aly39/video/7713183040133975314",
+ "url": "https://www.tiktok.com/@toure.aly39/video/7713183040133975314",
+ "platform": "TikTok",
+ "uploader": "toure.aly39",
+ "upload_date": "20261128",
+ "duration": 80,
+ "description": "☎️:05.06.64.49.72 (what) 3 PIÈCES HAUT STANDING YOPOUGON MAMI ADJOIA AU 220 000x5 PLUS 100 000. #location#maison#visibilité",
+ "transcript": "Voilà, vous voyez, ils répètent bien sûr le même appartement à 200,210,115. Voilà, regardez, ça c'est la chambre principale. Vous voyez, ici c'est le balcon, c'est 3 balcons hein, voilà ici c'est le balcon, ça c'est la chambre principale. Voilà, ça c'est la douche de la chambre principale, bouge visiteur, et 3 duches, voilà vous voyez, 3 duches, 3 d'ici. Vous voyez, ça c'est le 3ème balcon, voilà.",
+ "ocr": [
+  "Nana RE 2"
+ ],
+ "thumb": "thumbs/tt_7713183040133975314.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Mami Adjoia",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "caution": null,
+  "avance": null,
+  "agence": 100000,
+  "mois_a_payer": 5,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "balcon",
+   "douche"
+  ],
+  "resume": "Location d'un appartement 3 pièces haut standing à Yopougon Mami Adjoia, 220 000 F par mois payable sur 5 mois plus 100 000 F d'agence, contact au 05.06.64.49.72.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

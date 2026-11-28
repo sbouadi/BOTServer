@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713137978343722241",
+ "source_url": "https://www.tiktok.com/@paul.rochel.loba/video/7713137978343722241",
+ "url": "https://www.tiktok.com/@paul.rochel.loba/video/7713137978343722241",
+ "platform": "TikTok",
+ "uploader": "paul.rochel.loba",
+ "upload_date": "20261128",
+ "duration": 69,
+ "description": "Mise en location d'un studio de 70.000f Lieu: Yopougon camp militaire en face de pharmacie saint Laurent. Visite:5000f Contact:0711489393 #immobilierabidjan🇨🇮 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #debloquemesvue🥲🙏🏽 ",
+ "transcript": "Ils ont bâti des murs de doute et de mépris En sans pied j'ai mon futur et tout fait tout mépris Mais celui qui m'a fait, il transforme un triomphe Ce qu'il a mis en moi",
+ "ocr": [
+  "(IAE",
+  "LOL EI]"
+ ],
+ "thumb": "thumbs/tt_7713137978343722241.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "camp militaire",
+  "type": "studio",
+  "pieces": null,
+  "loyer": 70000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Mise en location d'un studio à 70 000 F à Yopougon camp militaire, en face de la pharmacie Saint Laurent. Frais de visite 5 000 F. Contact 0711489393.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

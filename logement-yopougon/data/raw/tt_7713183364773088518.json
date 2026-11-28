@@ -1,0 +1,33 @@
+{
+ "id": "tt_7713183364773088518",
+ "source_url": "https://www.tiktok.com/@paul.rochel.loba/video/7713183364773088518",
+ "url": "https://www.tiktok.com/@paul.rochel.loba/video/7713183364773088518",
+ "platform": "TikTok",
+ "uploader": "paul.rochel.loba",
+ "upload_date": "20261128",
+ "duration": 61,
+ "description": "Mise en location d'un studio américain sous forme de chambre salon. Lieu: Yopougon Koweït à côté de la cité Nestlé. Loyer: 70.000f Visite:5000f Contact:0711489393 #immobilierabidjan🇨🇮 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #debloquemesvue🥲🙏🏽 ",
+ "transcript": "Ce que ça bouche à lit, de que ça bouche à lit, ça fait l'accompli. Hallelujah. Ce que ça bouche à lit, ça fait l'accompli. Ce que c'est d'un bamou qui a eu sonne. Enfin oh Dieu, moi je sais y'a qui. La femme à la démoire, le mari très mêl'avama ben.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713183364773088518.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Koweït",
+  "type": "chambre salon",
+  "pieces": 2,
+  "loyer": 70000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Mise en location d'un studio américain sous forme de chambre salon à Yopougon Koweït, à côté de la cité Nestlé, loyer 70 000 F, frais de visite 5 000 F. Contact indiqué dans la légende.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

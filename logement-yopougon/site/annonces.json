@@ -1,5 +1,591 @@
 [
  {
+  "id": "tt_7713122675601853714",
+  "url": "https://www.tiktok.com/@bishop027immobilier/video/7713122675601853714",
+  "plateforme": "TikTok",
+  "auteur": "bishop027immobilier",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713122675601853714.jpg",
+  "quartier": "Maroc",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "equipements": [
+   "2 balcons",
+   "3 salles d'eau",
+   "balcon / terrasse",
+   "cuisine",
+   "plusieurs salles d'eau",
+   "étage"
+  ],
+  "resume": "Location d'un appartement de 3 pièces au 4e étage d'un bâtiment neuf à Yopougon Maroc, près du maquis Live et de l'école, à 220 000 F, avec 2 balcons et 3 salles d'eau.",
+  "texte": "YOP MAROC DANS UN BATIMENT CHOCO UNE BELLE 3 PIÈCES 220 k AVEC 2 BALCON 3 SALLES D’EAU BIEN CHIC 🥰 INTERRESSE APPEL  CONTACT 0787407535 #maison #immobilierabidjan #yopougon🇨🇮🎶 #appartementalouer  Votre divisé de matin, habitant sur le soir. Pichope immobilier. Monsieur le détecteur des jolis maisons sans esprit. La maison respite le monneur. Je suis au nouveau de Yopugon, Maroc. Yopugon, Maroc. Yopugon, Maroc. Dans une très belle maison de 3 pièces dans le quartier, non loin du maquis live, au live. Voilà, non loin de l'école bad aussi. Voilà, c'est une 3 pièces de 224. Avec 3, 12, 3 sals d'eau. Les champs sont tenants. Regardez vous-même la cuisine. Plata de caillat avec 2 balcones. Et le bâtiment est chocot. Un bâtiment chic. Un bâtiment chic. Un nouveau bâtiment tout est bien beau, tout est bien chic ici. Voilà. Vous me regardez, voici la douce des visiteurs. Voilà. Comme je l'ai dit, les deux champs sont autonomes. On s'est à vous de choisir votre chambre principale. Les deux champs sont grands. D'ailleurs, regardez-vous-même. Voilà. C'est une belle maison. 3 pièces. Chic. Voilà. Interessez-vous appeler rapidement? Appeler rapidement parce que ça n'a pas duré. Ça ne va pas durer. Voilà. C'est au 4e étage. Et puis ici, les mâches sont même pas longues. Les mâches ne sont pas longues. On est intéressé à pelles. Interessé à pelles. N'oublie pas de vous abonner, de partager, de mettre le coeur. Je vous aime, les gars. ill {| (l fi d",
+  "contacts": [
+   "0787407535"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713129314530708756",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713129314530708756",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713129314530708756.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "equipements": [
+   "3 douches et WC",
+   "4 balcons",
+   "balcon / terrasse"
+  ],
+  "resume": "Plusieurs 3 pièces à louer à Yopougon Cité Mamie Adjoua, 220 000 F/mois, 5 mois à payer + 100 000 F d'agence, habitables le 12 décembre. Contact [numéro masqué].",
+  "texte": "🔥 YOPOUGON CITÉ MAMIE ADJOUA – VICTOR LOBAD 🏠 Plusieurs 3 pièces disponibles ! ✅ 3 douches et WC ✅ 4 balcons 📅 Habitables le 12 décembre 💰 220.000 F/mois 📌 Conditions : 5 mois + 100.000 F 🔥 CHAP CHAP ! Réservez votre visite ! 📞 0767644618 #Yopougon #LocationAbidjan #Appartement3Pieces #ImmobilierCI #CôteDIvoire",
+  "contacts": [
+   "0767644618"
+  ],
+  "agence": 100000,
+  "precision_lieu": "Cité Mamie Adjoua",
+  "source_extraction": "règles + IA",
+  "total_entree": 1200000,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713130196949388565",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713130196949388565",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713130196949388565.jpg",
+  "quartier": null,
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "equipements": [
+   "2 douches",
+   "balcon / terrasse",
+   "balcons dans les 2 chambres",
+   "étage"
+  ],
+  "resume": "Location d'appartements 3 pièces à Yopougon, du 1er au 4e étage, à 200 000 F par mois, avec 5 mois à payer plus 100 000 F, contact [numéro masqué].",
+  "texte": "🏠 3 PIÈCES DISPONIBLES 🔥 💰 200.000 F / MOIS 🏢 Du 1er au 4e étage ✅ 2 douches ✅ Balcons dans les 2 chambres 📌 Conditions : 5 mois + 100.000 F 🔥 CHAP CHAP ! Ça ne dure pas ! 📞 0767644618 #LocationAbidjan #Yopougon #Appartement #ImmobilierCI Il est vrai d'être un adversaire Sur le côté quelques-uns m'y refouler Il ferait tout pour nous faire trep Quand tout va même à nos siesses sur qui compter Il est vrai d'être un adversaire Sur le côté quelques-uns m'y refouler 38. C'est pas par la craie, c'est que j'suis bien entouré Tous nos biens sont sous celles et nos exemples de anciens félés J'pensais mon carnet aujourd'hui je passe à la télé J'ai rappé comme son père juste pour honorer mon frère Représentant une oeuf deux, pas mieux, non terre Je regrette un peu les études, j'ai esquivé de peu l'estu Parce que j'avais en 35 heures aujourd'hui je l'ai en 30 minutes Alors on nous en vit, ouais ma passion j'en vit Tu sais que j'suis trop chaud que garantie et l'incendie J'ai trouvé mon plaisir à mettre en musique mon vécu",
+  "contacts": [
+   "0767644618"
+  ],
+  "agence": 100000,
+  "source_extraction": "règles + IA",
+  "total_entree": 1100000
+ },
+ {
+  "id": "tt_7713134983480708359",
+  "url": "https://www.tiktok.com/@brunesleger/video/7713134983480708359",
+  "plateforme": "TikTok",
+  "auteur": "brunesleger",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713134983480708359.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 210000,
+  "frais_visite": 5000,
+  "equipements": [
+   "3 salles d'eau",
+   "balcon / terrasse",
+   "carreaux vitrifiés",
+   "chauffe-eau",
+   "cuisine",
+   "grand balcon",
+   "plusieurs salles d'eau",
+   "spots lumineux",
+   "staffé",
+   "étage"
+  ],
+  "resume": "Location d'un bel appartement 3 pièces à Yopougon Cité Mamie Adjoua, du rez-de-chaussée au 4e étage, avec 3 salles d'eau, grands balcons et finitions staffées et carrelées. Loyer 210 000 F, décembre offert, visite 5 000 F. Contact WhatsApp indiqué dans la légende.",
+  "texte": "Brunes immobilier toujours. {{ 0153273240} whatsap} [[ À louer]] une sublime 3 pièces à yopougon cité mamie adjoua très beau appartement du Rez au 4 eme étage . 👉 mois de décembre est gratuit on ne paye rien { KADO } 👉 Loyer 210 milles  👉 3 salles d’eau  👉 3 grand balcon  👉 staffé aéré avec des carreaux vitrifié et des sports lumineux.  Visite 5 milles  Contact :0153273240//0777789059 #yopougon luxe immobilier #viralvideoviraltiktok🥰🤭 #deblocagedevuetiktok Je pose ma caméra sans chapeau, ce brûlisse mobilier, toujours. Toujours voyant comme moi dans la frais-pépite immobilière, comme vous le voyez, je suis au sein d'une 3 pièces à 215. Admirez-vous même le balcon, très grand balcon, il n'y a absolument rien à dire. Vous voyez, le salon est bien vaste, alloyez, 215 cadeaux de fin d'année. Vous voyez, là, c'est le balcon arrière, vous voyez, un bien-derie par exil. Vous voyez, vous voyez, vous voyez, vous voyez, vous voyez, le salon est très très grand. Vous voyez, là, là, là, là, le salon est très grand. Vous voyez, là, le cuisine, la cuisine est bien vaste, il y a un élevé, un système de chauffe-eau installé et éduit. Bien bien. Quand on défend un élevé, ce bâtiment où le professeur dit, moi le décembre est gratuit, vous attendez quoi? Vous attendez quoi, les divans? Vous attendez quoi? Tu as cherché mes opanans trois mois, 5, 1, 6 mois. Et même, on te dit ici, le Royale, 215. Tu paies pas moi le décembre. Le moindre décembre est gratuit, vous attendez quoi, les gars? Vous attendez quoi? Vous voyez, ça, c'est la douche de la visiteur. La maison qu'on voit de trois douches. Voilà, ça, c'est la chambre principale. La chambre principale est bien vaste. Voilà, avec sa douche. La douche de la chambre principale est bien vaste. Vous voyez, voilà. Ce sont les balconnes de la chambre principale. Je dis, mais il y a trois balconnes. Trois balconnes, la chambre principale avec le balcon. C'est pas qu'ils donnent ça. Chez les maisons où on dit on paie pas moi le décembre. Le m",
+  "contacts": [
+   "0153273240",
+   "0777789059"
+  ],
+  "precision_lieu": "Cité Mamie Adjoua",
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713139022402456853",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7713139022402456853",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713139022402456853.jpg",
+  "quartier": "Cité Mami Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Mise en location d'un haut de 3 pièces à 200 000 F, du 1er au 4ème étage, à Yopougon cité Mami Adjoua. Visite 5 000 F. Contact [numéro masqué].",
+  "texte": "Mise en location d'un haut de 3 pièces à 200.000f du 1er étage au 4ème étage.  Lieu: Yopougon cité Mami adjoua. Visite:5000f Contact:0711489393 #debloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮  Il est peur et pour jamais",
+  "contacts": [
+   "0711489393"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713149712735440148",
+  "url": "https://www.tiktok.com/@adorateuremmnuel/video/7713149712735440148",
+  "plateforme": "TikTok",
+  "auteur": "adorateuremmnuel",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713149712735440148.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "frais_visite": 5000,
+  "equipements": [
+   "3 balcons",
+   "3 salles d'eau",
+   "balcon / terrasse",
+   "chambres autonomes",
+   "chauffe-eau",
+   "cuisine",
+   "garage / parking",
+   "neuf",
+   "parking externe",
+   "plusieurs salles d'eau",
+   "staff et spots lumineux",
+   "staffé",
+   "vigile 24h/24",
+   "étage"
+  ],
+  "resume": "Location d'une maison neuve de 3 pièces à Yopougon Mamie Adjoua, du rez-de-chaussée au 2e étage, loyer 220 000 F (autres portes à 210 000 et 180 000 F), visite sur RDV 5000 F, plusieurs équipements.",
+  "texte": "0103831435((WAPSAP)) [[ALOUER]] 🚨🚨🚨NOUVELLE MAISON 🏡 PLUSIEURS PORTES DE 3PIECES  220 MILLE ,210 MILLE ET 180 Mlle A YOPOUGON MAMIE ADJOUA DU REZ AU 2 EM ÉTAGE AVEC :  👉 3 SALLES D’EAUX  👉 3 BALCONS  👉 STAFFER & SPOTE LUMINEUX  👉 CHAUFFE EAUX  👉 CHAMBRES AUTONOMES  👉 PARKING EXTERNE  👉 VIGILE 24h//24h ✅ LOYER : 220 MLLE  ✅ VISITE SUR RDV :  5000 fR  NB : IL EN A AUSSI DE 180 Mlle et de 210 MLLE ÉCRIVEZ MOI POUR LES IMAGES ☺️☺️👇👇 ☎️: 0103831435//0706134282 Sinaï immobilier toujours #sinaïimmobiliertoujours #viraltiktok  Salut chers tous sur ce naïe immobilier toujours Toujours moyen comme moi d'une vraie pupite immobilière Vous pouvez le voir, je juge au sein de la cité mamie adroit dans son propre pièce Nouvelle concession jamais habitée C'est une maison qui est nouvelle, il n'y a pas de chaleur humaine Il n'y a pas un esprit qui rentre à l'interieur Elle n'est neuf fois qu'on se l'achetait, dépendant l'on au supermarché Nous sommes dans la cuisine, c'est une belle et bien grande cuisine Bien jolie, il y a d'ailleurs pour moi en redistribution, il y a de l'eau Avec un système de chauffage Regardez comment la cuisine est grand, elle est bien grande Je prends mon dénat pour que vous puissiez bien voir l'espace qui vous est donné Nous sommes dans la buionderie, tout ça installé derrière la cuisine Nous avons une petite buionderie pour faire ce que vous voulez Voilà, c'est chez les lains, j'en peux, les femmes seront de quoi je parle Tout là, sur le salon, c'est l'espace Regardez la qualité des carreaux Ce n'est pas du pliquet du brach Voilà, c'est ce qu'on appelle le carreau importé provenant directement Nous sommes au niveau de la différence Vous devez comprendre que toutes les chambres sont au tournoi Voilà, et dans la différence, il y a un balcon Ici, je suppose que nous sommes dans la chambre amie Voilà La chambre visiteur amie Malgré que la chambre est bien mince et grande À nos mains, quand même Voilà Avec bien sûr le balcon qui peut être super vu sur la route Vo",
+  "contacts": [
+   "0103831435",
+   "0706134282"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 2,
+  "autres_liens": [
+   "https://www.tiktok.com/@adorateuremmnuel/video/7711378066337041685"
+  ]
+ },
+ {
+  "id": "tt_7713155280179121428",
+  "url": "https://www.tiktok.com/@alainzegbehi10/video/7713155280179121428",
+  "plateforme": "TikTok",
+  "auteur": "alainzegbehi10",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713155280179121428.jpg",
+  "quartier": "Maroc",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 120000,
+  "frais_visite": 5000,
+  "equipements": [
+   "cuisine"
+  ],
+  "resume": "Location d'un 3 pièces au rez-de-chaussée à Yopougon Maroc, antenne après le petit marché, loyer 120 000 F, frais de visite 5000 F. Contacts indiqués dans la légende.",
+  "texte": "Alain zegbehi vous présente une 3 pièces 120 mille au rez-de-chaussée yopougon Maroc antenne visite 5000 mille infos 0767082208/0501744553 Ok, salut, salut, c'est Alain Zébéi, votre aimer, c'est Victor, tu vous présentes ici. Une trois pièces, 120 000. Oui, voilà, les gars. Ça c'est budget, Annie, à terre, tout ce qui est le problème du pire, le problème du dos, le problème de beaucoup. Voilà, les gars. Oui, trois pièces, deux touches. 120 000 aurais des chaussées. Youpougon, Maroc, antenne après le petit marché. Voici la cuisine ici. Aurais des chaussées. Trois pièces, 120 000, budget Annie, à terre. Voilà, regardez. Voilà, deux végétaires ici. Oui. Youpougon, Maroc, antenne après le petit marché. Regardez, trois pièces, 120 000, budget Annie, à terre. Voilà, regardez. 120 000. 120 000. Trois pièces, 120 000. Youpougon, Maroc, antenne après le petit marché. Budget Annie, à terre. Voici la kitchen principal ici. Voilà. Voilà. Oui. 120 000, les loyers. Voici la douze de la chambre. Oui. Budget Annie, à terre. Bonus sur le salon. Allez ébouiller toujours votre aimabse Victor. Merci. Dans le niveau de vie à Jésus.",
+  "contacts": [
+   "0767082208",
+   "0501744553"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713168305971842356",
+  "url": "https://www.tiktok.com/@immobilieryopougon5/video/7713168305971842356",
+  "plateforme": "TikTok",
+  "auteur": "immobilieryopougon5",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713168305971842356.jpg",
+  "quartier": "Niangon Sud",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 130000,
+  "caution": 260000,
+  "avance": 260000,
+  "agence": 130000,
+  "mois_a_payer": 5,
+  "frais_agence": 80000,
+  "frais_visite": 5000,
+  "equipements": [
+   "cuisine",
+   "neuf"
+  ],
+  "resume": "Location d'un 3 pièces neuf en maison basse à Yopougon Niangon (Académie Diop, dernière boutique du quartier), 130 000 F par mois, 5 mois à payer, 2 mois de caution, 2 mois d'avance, 1 mois d'agence, 80 000 F de frais de démarcheur, visite 5 000 F.",
+  "texte": "Magnifique et superbe grande nouvelle 3pieces 130mil maison basse 🥰🏠✅🔑 130mil x5mois plus 80mil démarcheur  Détail: 2mois caution               2mois avance         1mois agence plus 100mil  Yopougon niangon à droite Academie diop dernière boutique dans le quartier mais très facile d’accès  Nb: nous disposons de 2portes des nouvelles constructions de 3pieces maison 🏠 basse  Visite 5mil Contact: 0711392732  #3piecesuit #2piece #visibilité #vue #fly @diby041immobilier @Yopougon 🥰immobilier 🏠✅🔑  Yo Pougon, Immobilier. Quand on vous demande de vous abonner là, c'est par rapport à toutes ces belles maisons là, c'est pour ne rien rater. Alors nous sommes actuellement à Yo Pougon Académie avec une très belle nouvelle construction de deux pas disponibles mais sont bien placées, voilà une grande coure avant qu'elle a. À Yo Pougon Académie Dioporte Denier Boudic, on a lancé le secteur Laguna Rissor, tout là là c'est ta maison, nouvelle construction, nouvelle pépériture maisons basse, voilà la cuisine est là avec une viandérie à l'arrière, façon du vent dans la vidéo c'est comme ça la maison s'est présente parce que c'est Yo Pougon Immobilier qui est au devant des choses, voilà on parle pas beaucoup, uniquement que les attaques légers du matin, trois pièces, cent trente mille fonds là, location, tout ce qui m'appelle Yo Pougon Immobilier maisons basso par ma maman au pied, ma grande asécieme par Montescalier maisons ça c'est pour toi. Très belle nouvelle construction de trois pièces pour tout tel grand dédain, deux cent trente mille fonds là, location maisons basse nouvelle construction disponible à Yo Pougon Académie Dioporte Denier Boudic à côté, voilà du restaurant Laguna Rissor. Là c'est la chambre des enfants, parce que tu vois dans la vidéo c'est comme ça c'est présent dans la maison de Gaillard, tout est grand, tout est beau, il y a une grande cour avant qu'elle est là où les enfants puissent s'amuser, puissent explorer, voilà tout est là, là c'est la chambre principale",
+  "contacts": [
+   "0711392732"
+  ],
+  "precision_lieu": "Niangon",
+  "source_extraction": "règles + IA",
+  "total_entree": 730000,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713175707731430676",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7713175707731430676",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713175707731430676.jpg",
+  "quartier": "Niangon",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 140000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Location d'un appartement de 3 pièces au 1er étage à 140 000 F, Yopougon Niangon Texaco, cité Socovim. Visite 5 000 F. Contact indiqué dans la légende.",
+  "texte": "Mise en location d'un bel appartement de 3 pièces à 140.000f au 1er étage. Lieu: Yopougon niangon texaco, cité socovim. Visite:5000f Contact:0711489393 #debloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮  .org D drum",
+  "contacts": [
+   "0711489393"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713182736701279527",
+  "url": "https://www.tiktok.com/@tms.immobilier/video/7713182736701279527",
+  "plateforme": "TikTok",
+  "auteur": "tms.immobilier",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713182736701279527.jpg",
+  "quartier": "Batim",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "equipements": [
+   "balcon",
+   "balcon / terrasse"
+  ],
+  "resume": "Location d'appartements de 3 pièces avec 2 balcons individuels à Yopougon Batim, loyer 200 000 F, contact [numéro masqué]. Images montrant un intérieur en cours de finition : carrelage marbre, placards coulissants à miroir.",
+  "texte": "Plusieurs portes de 3 pièces avec 2 balcons individuels a Yopougon batim  Loyer: 200.000 Contact: 05-45-44-96-05 #immobilierabidjan #appartementabidjan #investirenafrique #yopougon🇨🇮 #locationyopougon  Nous sommes présentement avec les autres membres de l'Ontario. Sur plusieurs appartements, des droites pièces, une vraie concentration, des coups à climatage, à la cuisson de l'huile, à l'aide des bancaux, sur la cuisson de l'huile, sur la cuisson de l'huile, sur la cuisson de l'huile, sur la cuisson de l'huile, sur la cuisson de l'huile, sur la cuisson de l'huile, sur la cuisson de l'huile, sur la cuisson de l'huile reinforcement. Hello! C'est ça, douche? Bon, là, ça y est. Allez, bon, on finit le tour. On y va pour la campagne, c'est ça.",
+  "contacts": [
+   "0545449605"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713182759493061927",
+  "url": "https://www.tiktok.com/@tms.immobilier/video/7713182759493061927",
+  "plateforme": "TikTok",
+  "auteur": "tms.immobilier",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713182759493061927.jpg",
+  "quartier": null,
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 180000,
+  "equipements": [
+   "neuf",
+   "étage"
+  ],
+  "resume": "Location d'un appartement de 3 pièces dans une nouvelle maison, du 1er au 4e étage, à Yopougon, loyer 180 000 F. Contact indiqué : [numéro masqué].",
+  "texte": "Plusieurs portes de 3 pièces nouvelle maison du 1er au 4em étage à Yopougon batim Loyer: 180.000 Contact: 05-45-44-96-05 #immobilierabidjan #appartementabidjan #investirenafrique #yopougon🇨🇮 #locationyopougon  Trois pièces, une nouvelle construction, plus d'époche, plus de quatre vitales, plus de bâtiments. À 180 000. La quinzaine de l'heure, c'est pour danser. C'est là que l'on fait, qu'est-ce qu'il y a là. La première de ça, là-bas. La première de ça, là-bas. Là-bas, là-bas. Là-bas, là-bas. Là-bas, là-bas. Là-bas, là-bas. Là-bas, là-bas. Au revoir. Merci.",
+  "contacts": [
+   "0545449605"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null
+ },
+ {
+  "id": "tt_7713182798386990357",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713182798386990357",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713182798386990357.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 180000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "frais_visite": 5000,
+  "equipements": [
+   "3 douches",
+   "WC",
+   "balcon",
+   "balcon / terrasse",
+   "cuisine",
+   "neuf",
+   "staffé",
+   "étage"
+  ],
+  "resume": "Location d'appartements 3 pièces neufs en finition, du rez-de-chaussée au 4e étage, à Ananeraie Mamie Adjoua (Yopougon), près de l'église catholique. Loyers de 180 000 à 220 000 F selon l'appartement, conditions 5 mois + 100 000 F d'agence, visite 5 000 F, remise des clés prévue le 12 décembre. Contact WhatsApp [numéro masqué].",
+  "texte": "🏠 3 PIÈCES À LOUER – YOPOUGON ANANERAIE MAMIE ADJOUA 🔥 📍 Juste à côté de l'église catholique ✅ 3 DOUCHES + WC 🏢 Du rez-de-chaussée au 4ᵉ étage 💰 Loyers : 180K / 200K / 210K / 220K 📌 Conditions : 5 mois + 100K 👀 Visite : 5.000 F 📅 En finition, disponibles le 12 décembre. 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 WhatsApp : 0767644618 #Yopougon #Ananeraie #LocationAbidjan #Appartement3Pièces #Immobilier Nickel, nickel, nickel, nickel, nickel, nickel, nickel du nouveau aïe Pougon, Mamy Adjoie, voilà, nous sommes si un joyau, voilà, et des magnifiques appartements. Voilà, plusieurs appartements de 3 pièces, 3 pièces, 220, 180, 210 et plus 200 000. Voilà, les appartements commencent ici à partir de 180 jusqu'à 220. Celle-ci, elle est à 220. Regardez comment elle est, staffé balafré, voilà. Magnifique appartement, nouvelle construction, jamais encore habitée. Pougon, Mamy Adjoie, tu es intéressé, tu viens, tu es intéressé, tu viens. Voilà, tu peux payer ta caution, remise des clés le 12 décembre. Et regardez, voilà, je fais mon entrée. Regardez l'appartement, 220 000. Et regardez, regardez un peu le salon. Gaia Salon! Gaia Salon! Gaia Salon! Admire un peu, regardez le balcon, regardez le balcon. Grand balcon! Regardez, sensé le balcon, admire un peu. Regardez comment c'est grand. Mamy Adjoie, regardez le cachet, accès très facile. Accès très, très, très, très, très, très, très facile. Balafré, regardez, voilà. Ici, c'est la cuisine. La cuisine vient de rien. Regardez, ici c'est la cuisine. 3 pièces, 220 000 en finition. 3 pièces, 220 000 en finition. 280 000 à 220 000. Plusieurs appartements de 3 pièces, regardez. Ici, c'est la bianderie pour laver les habits, tout et tout. Regardez, on va maintenant dans les chambres. Regardez, 3 pièces, Mamy Adjoie. Regardez, ça c'est du dédiciteur. Ici, on va pas pourner les sanitaires. Avec un balcon, 2 balcones. Un balcon dans la chambre principale. Regardez, c'est la belle vitrée ici, quand c'est qu'ils ont mis dans les placar",
+  "contacts": [
+   "0767644618"
+  ],
+  "agence": 100000,
+  "precision_lieu": "Ananeraie Mamie Adjoua",
+  "source_extraction": "règles + IA",
+  "total_entree": 1000000,
+  "publications": 5,
+  "autres_liens": [
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713183612614610197",
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713187741449604372",
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713188930531003669",
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713202841556454677"
+  ]
+ },
+ {
+  "id": "tt_7713183040133975314",
+  "url": "https://www.tiktok.com/@toure.aly39/video/7713183040133975314",
+  "plateforme": "TikTok",
+  "auteur": "toure.aly39",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713183040133975314.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "equipements": [
+   "balcon",
+   "balcon / terrasse",
+   "douche"
+  ],
+  "resume": "Location d'un appartement 3 pièces haut standing à Yopougon Mami Adjoia, 220 000 F par mois payable sur 5 mois plus 100 000 F d'agence, contact au [numéro masqué].",
+  "texte": "☎️:05.06.64.49.72 (what) 3 PIÈCES HAUT STANDING YOPOUGON MAMI ADJOIA AU 220 000x5 PLUS 100 000. #location#maison#visibilité Voilà, vous voyez, ils répètent bien sûr le même appartement à 200,210,115. Voilà, regardez, ça c'est la chambre principale. Vous voyez, ici c'est le balcon, c'est 3 balcons hein, voilà ici c'est le balcon, ça c'est la chambre principale. Voilà, ça c'est la douche de la chambre principale, bouge visiteur, et 3 duches, voilà vous voyez, 3 duches, 3 d'ici. Vous voyez, ça c'est le 3ème balcon, voilà. Nana RE 2",
+  "contacts": [
+   "0506644972"
+  ],
+  "agence": 100000,
+  "precision_lieu": "Mami Adjoia",
+  "source_extraction": "règles + IA",
+  "total_entree": 1200000,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713184080573009204",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713184080573009204",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713184080573009204.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 210000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "frais_visite": 5000,
+  "equipements": [
+   "3 douches",
+   "WC",
+   "chambres autonomes",
+   "cuisine",
+   "neuf",
+   "étage"
+  ],
+  "resume": "Appartement 3 pièces à louer à Yopougon Ananeraie Mamie Adjoua, près de l'église catholique, 3 douches + WC, du rez-de-chaussée au 4e étage, loyer 210 000 F, 5 mois + 100 000 F d'agence, visite 5 000 F, en finition, disponible le 12 décembre. Contact WhatsApp [numéro masqué].",
+  "texte": "🏠 3 PIÈCES À LOUER – YOPOUGON ANANERAIE MAMIE ADJOUA 🔥 📍 Juste à côté de l'église catholique. ✅ 3 DOUCHES + WC 🏢 Du rez-de-chaussée au 4ᵉ étage. 💰 Loyer : 210.000 F CFA 📌 Conditions : 5 mois + 100.000 F 👀 Visite : 5.000 F 📅 En finition, disponibles le 12 décembre. 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 WhatsApp : 0767644618 #Yopougon #Ananeraie #LocationAbidjan #Appartement3Pièces #Immobilier Voilà, encore, voici celle de 210 000, celle de 210 000, trois pierres de 210 000, toujours le pougon mami à droit, regardez la cuisine, toujours bien fait, ça fait une nouvelle construction, il n'y a pas de mauvaise puissance ici, il n'y a pas d'essuie de quelqu'un qui est ici d'abord, voilà, c'est une belle appartement, jamais encore à Duté, admirez un peu, voilà, c'est à fait, elle est par contre, par contre, bien grande, voilà, ça c'est le par contre, de la trois pièces de 210 000, 210 000 en finition, regardez, admirez un peu le salon, encore une fois de plus, voilà, on va maintenant, côté bien déri, regardez, bien déri, voilà, ici c'est la bien déri, encore, on va maintenant dans les champs, c'est trois douches, un droit du vaisseau, voilà, il doit des saloniers et des visiteurs, on n'a pas proponné les sanitaires, premier chambre, toutes les chambres sont autonomes, voilà, sauf que celle de 210 000, là, il n'y a pas de parcours, voilà, les chambres de 210 000, il n'y a pas de parcours, ce n'est les chambres de 220 000, là tout en bas, on va sur les douches, admirez un peu, voilà, 210 000, là, la caucie, bien élevé, alors, admirez, allez, va chambre, deuxième chambre, aussi à parcours, ici que c'est la chambre principale qui est ici, voilà, voilà, sa douche, voilà, papa, maman, voilà votre chambre, allez, par contre, bien grand, il est deux, trois places, ça rende sans problème, sans problème, ce qui a fait par la frie, allez, voilà, belle vitrée.",
+  "contacts": [
+   "0767644618"
+  ],
+  "agence": 100000,
+  "precision_lieu": "Ananeraie Mamie Adjoua",
+  "source_extraction": "règles + IA",
+  "total_entree": 1150000,
+  "publications": 2,
+  "autres_liens": [
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713190846673407252"
+  ]
+ },
+ {
+  "id": "tt_7713184648599276852",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713184648599276852",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713184648599276852.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "frais_visite": 5000,
+  "equipements": [
+   "balcon / terrasse",
+   "cuisine",
+   "staffé",
+   "étage"
+  ],
+  "resume": "Location d'un appartement 3 pièces à Yopougon Ananeraie Mamie Adjoua, juste à côté de l'église catholique, avec 2 douches et WC, en finition, disponible à partir du 12 décembre. Loyer 200 000 F, 5 mois à payer + 100 000 F d'agence, visite 5 000 F. Contact WhatsApp [numéro masqué].",
+  "texte": "🏠 3 PIÈCES À LOUER – YOPOUGON ANANERAIE MAMIE ADJOUA 🔥 📍 Juste à côté de l'église catholique. ✅ 2 DOUCHES + WC 🏢 Du rez-de-chaussée au 4ᵉ étage. 💰 Loyer : 200.000 F CFA 📌 Conditions : 5 mois + 100.000 F 👀 Visite : 5.000 F 📅 En finition, disponibles le 12 décembre. 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 WhatsApp : 0767644618 #Yopougon #Ananeraie #LocationAbidjan #Appartement3Pièces #Immobilier celle de 200.000, toujours sur le même bâtiment, celle de 200.000 l'eau et vous avez dit ici là, c'est plusieurs appartements de 3 pièces, 180.000 francs 200.000 l'eau, 210.000 et 220.000, voilà celle de 200.000 Ah là, il fait mon entrée Regardez Ah là, là c'est le salon Le salon qui est là, admirez vous-même Admirez vous-même Voilà Le salon qui est là, bien staffé C'est la cuisine Elle chauffe loin Première chambre Elle s'allouche Voilà Avec s'allouche Belle vitre, toujours staffé la chambre Avec un petit balcon Voilà Admirez Belle vitre La chambre toujours Deuxième chambre, voilà s'allouche C'est trop doux, je vais essayer Un petit balcon dans la chambre Voilà, admirez Bonus sur le salon",
+  "contacts": [
+   "0767644618"
+  ],
+  "agence": 100000,
+  "precision_lieu": "Ananeraie Mamie Adjoua",
+  "source_extraction": "règles + IA",
+  "total_entree": 1100000,
+  "publications": 3,
+  "autres_liens": [
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713190295545974037",
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7713193859542486293"
+  ]
+ },
+ {
+  "id": "tt_7713213653960412436",
+  "url": "https://www.tiktok.com/@alainzegbehi10/video/7713213653960412436",
+  "plateforme": "TikTok",
+  "auteur": "alainzegbehi10",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713213653960412436.jpg",
+  "quartier": "Maroc",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 180000,
+  "frais_visite": 5000,
+  "equipements": [
+   "balcon / terrasse",
+   "chauffe-eau",
+   "climatisation",
+   "climatisé",
+   "neuf",
+   "étage"
+  ],
+  "resume": "Location d'un 3 pièces neuf au premier étage à Yopougon Maroc, jamais habité, habitable le 20 décembre, à 180 000 F, avec climatisation et eau chaude installées, frais de visite 5000 F.",
+  "texte": "Alain zegbehi vous présente une 3 pièces 180 mille au premier étage yopougon Maroc antenne visite 5000 mille infos 0767082208/0501744553 Ok, salut, salut, c'est Alain Zébéi, what's up, c'est Victor, je vous présente ici une trois pièces au premier étage de Pougon, Maroc, Antenne avant le petit machin, oui, parce que l'accusé qui est là, 180 000 lois, oui, il y a déjà de la climatisation qui est déjà installée, le système de l'eau chaude est déjà installée, habitable 20 décembre, oui, voilà, sur le salon, oui, 180 000 lois, 180 000 lois au premier étage, nouvelle construction jamais habitée, habitable 20 décembre, oui, voilà, aussi le balcon, oui, voilà, Pougon, Maroc, Antenne avant le petit machin, ok, voici la douche des visiteurs ici, vous voyez qu'il y a des fenêtres pour éviter les retours, voilà, voici la chambre des enfants ici, des grandes pièces habitables, veux, décembre, voilà, nouvelle année, nouvelle maison, 180 000 lois au premier étage, oui, voici la chambre principale ici, très très grand chambre, regardez, voilà, 180 000 lois, vous voyez que les climatisations sont déjà installées, tout est déjà là, voilà, il y a de la l'eau courante, vous voyez là, habitable 20 décembre, voilà, regardez, voilà, bonus sur le salon, allez-y, vous avez toujours votre aimant cette vitesse, merci, donnez votre vie à Jésus.",
+  "contacts": [
+   "0767082208",
+   "0501744553"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 2,
+  "autres_liens": [
+   "https://www.tiktok.com/@alainzegbehi10/video/7707263160595533077"
+  ]
+ },
+ {
+  "id": "tt_7713259301296442631",
+  "url": "https://www.tiktok.com/@bishop027immobilier/video/7713259301296442631",
+  "plateforme": "TikTok",
+  "auteur": "bishop027immobilier",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713259301296442631.jpg",
+  "quartier": "Songon Adiapodoumé",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 210000,
+  "equipements": [
+   "3 balcons",
+   "3 douches",
+   "balcon / terrasse",
+   "caméra de surveillance",
+   "chauffe-eau",
+   "cuisine",
+   "cuisine équipée",
+   "garage / parking",
+   "parking",
+   "virgil",
+   "étage"
+  ],
+  "resume": "Location d'un appartement de 3 pièces au 1er étage à Songon Adiapodoumé (Yopougon), loyer 210 000 F négociable, avec 3 balcons, 3 douches, chauffe-eau, parking, caméra de surveillance et cuisine équipée. Contact par téléphone indiqué dans la légende.",
+  "texte": "3 PIECES EN LOCATION AVEC 3 BALCON 3 DWC CHAUFFE EAU PARKING CAMERA DE SURVEILLANCE ET VIRGIL AU 1ER ETAGE SONGON ADIAPOTÉ LOYER 210 k  INTERRESSE APPEL  CONTACT 0787407535 #songon #maison #3piece #yopougon🇨🇮🎶  Waouh, t'as du goût c'est m'éteint et a bidet c'est le monsieur à la mission de mobilier, monsieur le détecteur de chelou mais j'en sais espoir Waouh, je suis dans une maison de 3 pièces Clavier! Oh, c'est une bing Regardez comme il m'a admiré Une vue de sauvons diapotées Avant la nouvelle mérite Waouh, c'est une maison full option Une maison lumineuse Regardez la cuisine La cuisine a deux empris Voilà On s'en va par ici Waouh, c'est une belle maison qui respire bonheur Avec trois douches Trois balcones Les deux chambres ont le balcon Regardez, ça c'est la douche des visiteurs Tout est classe dedans Tout est classe Voilà C'est la première chambre Regardez tout est bon Il n'y a absolument rien à dire Il n'y a rien à dire Voilà C'est la douche de la première chambre Regardez-vous Voilà, et on lui parle pour Voilà C'est une maison de 225 cas On peut négocier Revoir le loyer jusqu'à 215-210 cas Voilà On parle de la Une chambre Regardez-vous Joli Très belle maison Voilà C'est la deuxième chambre Voici Voilà, ici Voilà C'est la deuxième chambre Intéressé, il faut appeler rapidement Ça ne va pas durer 210 cas, 210 cas passent Trois pièces au premier état Une maison jamais habituée Avec pas de caméras de surveillance Avec trois douces, avec trois balefons Il n'y a rien à dire N'oubliez pas de nous abonner De partager, de mettre les coeurs Si ce n'est pas bon, bonne vie à Jésus Merci LULU Etrenr",
+  "contacts": [
+   "0787407535"
+  ],
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7713260124227292434",
+  "url": "https://www.tiktok.com/@toure.aly39/video/7713260124227292434",
+  "plateforme": "TikTok",
+  "auteur": "toure.aly39",
+  "date": "20261128",
+  "thumb": "thumbs/tt_7713260124227292434.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "equipements": [
+   "balcon",
+   "balcon / terrasse",
+   "douche sanitaire",
+   "neuf",
+   "placard vitrifié"
+  ],
+  "resume": "Location d'un 3 pièces haut standing à Yopougon Mami Adjoia, nouvelle construction jamais habitée, loyer 200 000 F x5 mois plus 100 000 F d'agence, avec chambre principale, chambre d'invités, douche visiteur et balcon. Contact [numéro masqué].",
+  "texte": "☎️:05.06.64.49.72 (what) 3 PIÈCES HAUT STANDING YOPOUGON MAMI ADJOIA AU 1ERE,2IEME,3IEME,4IEME ÉTAGES NOUVELLE CIRCONSCRIPTION LOYER: 200 000x5 PLUS 100 000. #location#maison#visibilité# Vous voyez, ça c'est la chambre principale avec sa douche sanitaire de qualité, vous voyez, ça c'est la chambre principale. Il répète bien, il y a des appartements de 220 000 francs, c'est 3 balcones. Ah là, vous voyez, regardez, regardez. Ah là. Ça c'est la chambre principale, regardez, placard vitrifié, regardez. Ah là. La bouche visiteuse. Mamie Yoku, mamie Aljoa, ça c'est la bouche visiteuse. Regardez, nouvelle construction n'est jamais habité. Ah là, ça c'est la chambre des invités. Ah là, c'est la chambre des invités. Ah là, vous voyez, vous voyez, tapé au dain. Ah là, regardez, avec son balcon, 200 000 francs. WTCS - | A vdi --",
+  "contacts": [
+   "0506644972"
+  ],
+  "agence": 100000,
+  "precision_lieu": "Mami Adjoia",
+  "source_extraction": "règles + IA",
+  "total_entree": 1100000,
+  "publications": 1
+ },
+ {
   "id": "tt_7712744625223585032",
   "url": "https://www.tiktok.com/@brunesleger/video/7712744625223585032",
   "plateforme": "TikTok",
@@ -190,6 +776,35 @@
   ]
  },
  {
+  "id": "tt_7712862022949539093",
+  "url": "https://www.tiktok.com/@annilove225/video/7712862022949539093",
+  "plateforme": "TikTok",
+  "auteur": "annilove225",
+  "date": "20261127",
+  "thumb": "thumbs/tt_7712862022949539093.jpg",
+  "quartier": "Académie",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 180000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Location d'un appartement 3 pièces à Yopougon Académie carrefour fin goudron, 180 000 F, disponible vide aux 1er, 2e et 3e étages, près du collège Vincent le Leader. Contact [numéro masqué].",
+  "texte": "03 pièces 180 mil Yopougon académie carrefour fin goudron disponible vide au 1er 2eme et 3eme étage bien placé en bordure collé au collège Vincent le leader  Contact: 0767314212 #maisonalouer #appartement #immobilier #locationmaison #locationimmobiliere  je vous ai dit que je suis le centre de tous les bonnes affaires et tous les bonnes affaires immobiliers voilà, c'est ça du magnifique appartement que vous voyez là, c'est un respect totalement le bonheur regardez la maison, très très belle maison, il n'y a absolument rien, il y a 180 cas seulement le bonheur j'ai avis que j'ai intéressé, tu viens pas ça rapidement il y a beaucoup d'académie, non loin du carré fou, fin Goudron c'est la maison qui est là, la maison respecte totalement le bonheur 180 cas seulement tu payes, tu dors 180 cas seulement tu payes, tu dors ça n'a pas du riz, j'ai avis que j'ai intéressé tu viens pas dans l'appartement rapidement soit douche enfant, douche visiteur chambre enfant, les affaires elles sont très vastes c'est très très très très très très très pauvre voilà, c'est là que la maison respite la maison respite la maison respite j'ai avis que j'ai intéressé je viens pas dans l'appartement 180 cas seulement ou troisième étage ou troisième étage troisième étage, ça c'est la chambre principale c'est très très grand, il n'y a absolument rien à dire j'ai avis que j'ai intéressé après le rapide, demandez les mots en description merci",
+  "contacts": [
+   "0767314212"
+  ],
+  "precision_lieu": "Académie carrefour fin goudron",
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 2,
+  "autres_liens": [
+   "https://www.tiktok.com/@annilove225/video/7712451616602967316"
+  ]
+ },
+ {
   "id": "tt_7712862339493563669",
   "url": "https://www.tiktok.com/@immobilieryopougon5/video/7712862339493563669",
   "plateforme": "TikTok",
@@ -257,6 +872,75 @@
   ],
   "source_extraction": "règles + IA",
   "total_entree": null
+ },
+ {
+  "id": "tt_7712966320412773639",
+  "url": "https://www.tiktok.com/@brunesleger/video/7712966320412773639",
+  "plateforme": "TikTok",
+  "auteur": "brunesleger",
+  "date": "20261127",
+  "thumb": "thumbs/tt_7712966320412773639.jpg",
+  "quartier": "Mamie Adjoua",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "frais_visite": 5000,
+  "equipements": [
+   "3 grands balcons",
+   "3 salles d'eau",
+   "balcon / terrasse",
+   "carreaux vitrifiés",
+   "cuisine",
+   "plusieurs salles d'eau",
+   "sports lumineux",
+   "staff aéré",
+   "staffé",
+   "étage"
+  ],
+  "resume": "Location d'un appartement 3 pièces à Yopougon Cité Mamie Adjoua, du rez-de-chaussée au 4e étage, loyer 200 000 F, 3 salles d'eau, 3 grands balcons, carreaux vitrifiés et spots lumineux ; mois de décembre offert ; visite 5 000 F ; contact par téléphone.",
+  "texte": "Brunes immobilier toujours. {{ 0153273240} whatsap} [[ À louer]] une sublime 3 pièces à yopougon cité mamie adjoua très beau appartement du Rez au 4 eme étage . 👉 mois de décembre est gratuit on ne paye rien { KADO } 👉 Loyer 200 milles  👉 3 salles d’eau  👉 3 grand balcon  👉 staffé aéré avec des carreaux vitrifié et des sports lumineux.  Visite 5 milles  Contact :0153273240//0777789059 #yopougon luxe immobilier #viralvideoviraltiktok🥰🤭 #deblocagedevuetiktok  Je pose ma caméra sans jeter tout ce brunesse immobilier toujours. Toujours le moyen commun à la vraie pépite immobilière. Comme vous le voyez, je suis au sein d'une pépite. Voilà, pépite immobilière. Voilà, trois pièces, 200 000 francs. Voilà, voyez, la cuisine très proche. Bien gras avec chauffe au installé. Voilà, le salon est très très très proche. Voilà, avec le camo vitrifié. Vous voyez, là, c'est la première douche. Voilà, la première douche. Très propre, ça c'est la douche principale. Voilà, voyez, voilà, il fait comme ça. Là, c'est la chambre qui est là. Oui, la chambre est bien grûne. Voilà, la chambre est bien grûne. Voilà, voyez, avec son balcon qui est là. Voyez le balcon de la chambre, voilà. La chambre est très très très grûne. Voilà, ça c'est la chambre principale. Voilà. Là, c'est la douche des visiteurs ainsi que la douche des enfants. Très propre. Voilà, voyez, là c'est la chambre des enfants. Très grûne également avec son balcon. Vous voyez, c'est pas cadeau ça. Voilà, très très très propre. Il n'y a absolument rien à dire. Comme vous pas de brunesse immobilier. Voilà, c'est la qualité. Avec moi, c'est la qualité. Toujours dans les mêmes veilles, vous voyez. Voilà, là c'est encore le balcon. Voilà, vous voyez. C'est ton pontail de situation. Quand tu filmes comme ça, tout le palais c'est pour toi.",
+  "contacts": [
+   "0153273240",
+   "0777789059"
+  ],
+  "precision_lieu": "Cité Mamie Adjoua",
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7712974024078363905",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7712974024078363905",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261127",
+  "thumb": "thumbs/tt_7712974024078363905.jpg",
+  "quartier": "Maroc",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 130000,
+  "frais_visite": 5000,
+  "equipements": [
+   "cour arrière",
+   "cour avant"
+  ],
+  "resume": "Mise en location d'une maison basse de 3 pièces à 130 000 F avec cour avant et arrière à Yopougon Maroc Akoï. Visite 5 000 F. Contact [numéro masqué].",
+  "texte": "Mise en location d'un maison basse de 3 pièces à 130.000f avec cour avant et arrière. Lieu: Yopougon Maroc akoï. Visite:5000f Contact:0711489393 #immobilierabidjan🇨🇮 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #debloquemesvue🥲🙏🏽  Tout se voit ici qu'mais hiver Il change mes larmes en une danse de joie Car en lui j'ai trouvé ma voie Lève son nom",
+  "contacts": [
+   "0711489393"
+  ],
+  "precision_lieu": "Maroc akoï",
+  "source_extraction": "règles + IA",
+  "total_entree": null,
+  "publications": 3,
+  "autres_liens": [
+   "https://www.tiktok.com/@paul.rochel.loba/video/7712976149365771540",
+   "https://www.tiktok.com/@paul.rochel.loba/video/7711402532743990548"
+  ]
  },
  {
   "id": "tt_7712394760769637653",
@@ -1419,45 +2103,6 @@
   ]
  },
  {
-  "id": "tt_7711378066337041685",
-  "url": "https://www.tiktok.com/@adorateuremmnuel/video/7711378066337041685",
-  "plateforme": "TikTok",
-  "auteur": "adorateuremmnuel",
-  "date": "20261123",
-  "thumb": "thumbs/tt_7711378066337041685.jpg",
-  "quartier": "Mamie Adjoua",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 220000,
-  "frais_visite": 5000,
-  "equipements": [
-   "3 salles d'eau",
-   "accessible",
-   "aéré",
-   "balcon / terrasse",
-   "chambres autonomes",
-   "cuisine",
-   "long balcon",
-   "neuf",
-   "plusieurs salles d'eau",
-   "staffer",
-   "staffé",
-   "étage"
-  ],
-  "resume": "Location d'un 3 pièces neuf, jamais habité, au 1er étage à Batim 3, Cité Mamie Adjoua, Yopougon. Loyer 220 000 F, visite sur RDV 5 000 F. Agence Sinaï Immobilier.",
-  "texte": "0103831435((WAPSAP)) [[ALOUER]] 3PIECES BON STANDING YOPOUGON MAMIE ADJOUA AU SEIN DEBLA CITÉ BATIM 3 AU 1ER ÉTAGE NOUVELLE 🏡 😁😁😁 NOUVELLE ANNÉE AU SEIN DE CETTE BELLE CITÉ AVEC :  👉 3 SALLES D’EAUX  👉 CHAMBRE AUTONOMES  👉 LONG BALCONS  👉 AÉRÉ  👉 ACCESSIBLE ☑️  👉 STAFFER  ✅ LOYER : 220 MLLE  ✅ VISITE SUR RDV : 5000 fR  ☎️ : 0103831435//0706134282 Sinaï immobilier toujours #sinaïimmobiliertoujours #viraltiktok  Vous êtes deux seuls mon sous le palais, deux sous le palais. Salut chers tous au Sinaïs immobiliers toujours. Toujours moins encore moi dans la vraie pépite immobilière. Comme vous pouvez le voir, au sein d'une trois pièces, un bon spontané, nous ne vaux appartements jamais habité. Nous ne vaux appartements jamais habité. Nous sommes au sein de la Cité Mamie à Joie. Cité Mamie à Joie précisément à Batin III. C'est une cité belle et bien propre, bien butumée. Regardez la cuisine de l'appoutement. La cuisine est très très très très grande, très vaste. Bien jolie, il n'y a rien à dire. Tout est là, tout est là dans la maison, tout est là dans la maison. Voilà, ça tu m'allais faire toi un pièce. Voilà. Ici nous avons, comme vous pouvez le voir, la salle visiteuse. La douche visiteuse, la douche, c'est un concours. Là c'est le salon qu'on pouvait bien voir. Ici nous avons la chambre des enfants. Voilà. Tout est à sa place, tout est bien placé. Voilà. Avec un salle d'eau, bien qu'il n'y a plus de poids. Qu'est-ce qu'il y a ? Voilà, les chambres sont au tonneau. Voilà. Voilà plus la chambre. La caif est ici. Nouvelle maison, jamais habité au premier étage. Voilà. Ici nous avons la principale. Voilà. Tout est à sa place, tout est à sa place. Bien gaya, bêche, bien poids. Voilà. Et là, la douche est bien grande. Bien vaste, bien gaya. Il y a vraiment rien à dire. Voilà. On a un peu le salon. C'est là, il m'oublie de jouer. On s'est parti, mon question. Ciao ciao. Débatime toi. La cité est belle, bien bêtime. Bien bêtime. een » Lestases———) NUM À 4 WELL Un",
-  "contacts": [
-   "0103831435",
-   "0706134282"
-  ],
-  "precision_lieu": "Cité Mamie Adjoua (Batim 3)",
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
- },
- {
   "id": "tt_7711398986699099410",
   "url": "https://www.tiktok.com/@bishop027immobilier/video/7711398986699099410",
   "plateforme": "TikTok",
@@ -1485,33 +2130,6 @@
   "contacts": [
    "0787407535"
   ],
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7711402532743990548",
-  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7711402532743990548",
-  "plateforme": "TikTok",
-  "auteur": "paul.rochel.loba",
-  "date": "20261123",
-  "thumb": "thumbs/tt_7711402532743990548.jpg",
-  "quartier": "Maroc",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 130000,
-  "frais_visite": 5000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "Mise en location d'un appartement de 3 pièces au 2ème étage à Maroc Elysée (Yopougon) à 130 000 F, douche et WC; visite à 5 000 F. Contact [numéro masqué].",
-  "texte": "Mise en location d'un appartement de 3 pièces à 130.000f au 2ème étage. Nb: c'est une douches wc. Lieu: Yopougon Maroc Elysée. Visite:5000f Contact:0711489393 #debloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮  J'ai un Dieu puissant là-haut Bon je quille Au revoir Et je suis Benon Benoît",
-  "contacts": [
-   "0711489393"
-  ],
-  "precision_lieu": "Maroc Elysée",
   "source_extraction": "règles + IA",
   "total_entree": null,
   "publications": 1
@@ -2251,11 +2869,10 @@
   "precision_lieu": "Maroc mouton",
   "source_extraction": "règles + IA",
   "total_entree": null,
-  "publications": 4,
+  "publications": 3,
   "autres_liens": [
    "https://www.tiktok.com/@paul.rochel.loba/video/7707949103929511189",
-   "https://www.tiktok.com/@paul.rochel.loba/video/7706864729729535252",
-   "https://www.tiktok.com/@paul.rochel.loba/video/7705028141084871956"
+   "https://www.tiktok.com/@paul.rochel.loba/video/7706864729729535252"
   ]
  },
  {
@@ -3677,10 +4294,9 @@
   "precision_lieu": "Academie Diop",
   "source_extraction": "règles + IA",
   "total_entree": 850000,
-  "publications": 3,
+  "publications": 2,
   "autres_liens": [
-   "https://www.tiktok.com/@immobilieryopougon5/video/7707983483972373781",
-   "https://www.tiktok.com/@immobilieryopougon5/video/7705063735928360213"
+   "https://www.tiktok.com/@immobilieryopougon5/video/7707983483972373781"
   ]
  },
  {
@@ -4331,34 +4947,6 @@
   "publications": 1
  },
  {
-  "id": "tt_7707263160595533077",
-  "url": "https://www.tiktok.com/@alainzegbehi10/video/7707263160595533077",
-  "plateforme": "TikTok",
-  "auteur": "alainzegbehi10",
-  "date": "20261112",
-  "thumb": "thumbs/tt_7707263160595533077.jpg",
-  "quartier": "Maroc",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 180000,
-  "frais_visite": 5000,
-  "equipements": [
-   "cuisine"
-  ],
-  "resume": "Location d'une maison basse de 3 pièces (salon, cuisine, chambres, douche) à 180 000 F à Yopougon Maroc derrière Petroci, frais de visite 5000 F, contact [numéro masqué] / [numéro masqué].",
-  "texte": "Alain zegbehi vous présente une 3 pièces 180 mille maison basse yopougon Maroc derrière Petroci visite 5000 pièces infos 0767082208/0501744553 Ok, salut salut, c'est Alain Zébéhi, what's up, serviteur, tu vous présentes ici? Une trois pièces, 180 000, vous voyez? Yopugon Maropetrocy, très bien placé, regardez. Vous voyez, il y a le salon, voilà. Voici la cuisine ici, y compris la bionderie, il y a là, c'est la bionderie. Voilà, voici la cuisine ici. 180 000, la budget Bahoule, regardez. Voilà, maison basse, maison de raison. Yopugon Maropetrocy. Regardez, apprécié. Rien à dire. Rien à dire, voici la douche visiteur ici. Maison basse, maison de raison. Prête à poter, prête à biter. Y'a rien à dire, voici la chambre des enfants ici. Voici, voilà, c'est la chambre des enfants, vous voyez là. Très grande chambre. Vous ne t'avez pas dit si tu peux poser là. Voici la chambre des enfants, vous voyez. 180 000, vous voyez. 180 000, maison basse, maison de raison. Yopugon Maropetrocy. Voici la chambre principale. La précipité, regardez. Regardez la précipité. Très, très, très, très, très, très, très, très grand chambre. Voilà, bonne chambre bien placée. Regardez, voilà. Voici la douche de la chambre ici. Voici la douche de la chambre. OK. Bonne nuit sur le salon. Allez-y. Merci. Donnez votre vie à Jésus.",
-  "contacts": [
-   "0767082208",
-   "0501744553"
-  ],
-  "precision_lieu": "Maroc derrière Petroci",
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
- },
- {
   "id": "tt_7707286874221759764",
   "url": "https://www.tiktok.com/@alainzegbehi10/video/7707286874221759764",
   "plateforme": "TikTok",
@@ -4744,10 +5332,7 @@
   "precision_lieu": "Maroc antenne",
   "source_extraction": "règles + IA",
   "total_entree": null,
-  "publications": 2,
-  "autres_liens": [
-   "https://www.tiktok.com/@brunesleger/video/7705154644263144711"
-  ]
+  "publications": 1
  },
  {
   "id": "tt_7706516182483946760",
@@ -5140,10 +5725,7 @@
   "precision_lieu": "Academie diop",
   "source_extraction": "règles + IA",
   "total_entree": 800000,
-  "publications": 2,
-  "autres_liens": [
-   "https://www.tiktok.com/@immobilieryopougon5/video/7705015200298093844"
-  ]
+  "publications": 1
  },
  {
   "id": "tt_7706168228770270516",
@@ -5477,10 +6059,7 @@
   "precision_lieu": "Charles Diby",
   "source_extraction": "règles + IA",
   "total_entree": null,
-  "publications": 2,
-  "autres_liens": [
-   "https://www.tiktok.com/@toure.aly39/video/7705104874354068744"
-  ]
+  "publications": 1
  },
  {
   "id": "tt_7705865795288485140",
@@ -5724,10 +6303,7 @@
   ],
   "source_extraction": "règles + IA",
   "total_entree": null,
-  "publications": 2,
-  "autres_liens": [
-   "https://www.tiktok.com/@alainzegbehi10/video/7705141092336848149"
-  ]
+  "publications": 1
  },
  {
   "id": "tt_7705423673838128405",
@@ -5812,178 +6388,5 @@
   ],
   "source_extraction": "règles + IA",
   "total_entree": null
- },
- {
-  "id": "tt_7704865706931752213",
-  "url": "https://www.tiktok.com/@aboufofana0759/video/7704865706931752213",
-  "plateforme": "TikTok",
-  "auteur": "aboufofana0759",
-  "date": "20261106",
-  "thumb": "thumbs/tt_7704865706931752213.jpg",
-  "quartier": "Cité Abdoulaye Diallo",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 130000,
-  "mois_a_payer": 5,
-  "frais_agence": 80000,
-  "equipements": [
-   "2 douches",
-   "étage"
-  ],
-  "resume": "Maison à louer de 3 pièces avec 2 douches à Yopougon, Cité Abdoulaye Diallo, au premier étage. Loyer 130 000 F, 5 mois à payer plus 80 000 F d'agence. Contact [numéro masqué].",
-  "texte": "TikTok video #7704865706931752213 … MAISON A LOUER UNE 3PIÈCES 130MILLES AVEC 2DOUCHES YOPOUGON CITÉ ABDOULALYEDIALLO À AU PREMIER ÉTAGE 5MOIS PLUS 80MILLES TEL 0103118289 d us BOMILLES EL 0103118289 MAISON À LOUER UI 3PIÈCES130MILLES A at PREMIER ÉTAGE 5MOISFLUS 80MILLES TEL0103118289 son A LOUER UNE CITÉ ABDOULALYE DIALEO fIOIS PLUS 80MILLES MEL 0103118289 BDOULALYE DIALLO REMIER ÉTAGE PLUS 80MILLES 0103118289 MAISON A LOUER UNE CITÉ ABDOULALYE DIALLO SMOIS PLUS 80MILLES 5MOIS PLUS 80 M CE 3PIÈCES 130MILEES AVEC 2DOUCHESYOPOUGON CITÉ ABDOULAEYE DIALLO 5MOIS PLUS'80MIÈLES 5MOIS PLUS 80MIL EE LOUER UNE MILLES AVEC YOPOUGON NPA LOUER UNE SISOMILLES AVEC 8OMILLES EMIER ÉTAGE SMOIS PLUS BOMILLES 3PIÈCES 130MIL 5MOIS PLUS 80 TEL 010311826 MAISON A LOUER 3PIÈCES 130MILLES A 2DOUCHES YOPOUCG CITÉ ABDOULALYE DI AU PREMIER 5SMOIS PLUS TEL 0103 AISON A LOUER UNE hors 1SOMIÈLES AVEC DOUCHES YOPOUGON É ABDOULALYE DIALLO . MAISON ALOUER UNE PIÈCES 130MILLES AVEC MAISON A LOUER UN JAISON A LOUER UNE” OIS PLUS 80MILLES A LOUER UNE OMILLES AVEC MAISON À LOUER UNE B 3PIÈCES 130MILLES AVEC 5MOIS PLUS 80MILLE 5MOIS PLUS 80MILÈLES JS BOMILLES )3118289 CIMÉ ABDOULALYE DIALLO AU PREMIER ÉT |] SMOIS PLUS 80MI TEL 0103171828 N AMÔUER UNE 130MILLES AVEC HES YOPOUGONI OULALYE DIALLO CITÉ AU PREMIERÉTAGE SMOIS PLUSSOMILLES .. 4 TEL 0108118289 \"À 0103118289 A LQRER QNE CIT ( AUTRREMIER ÉTAG e, TEL 0103118289 SPIÈCES 130MILLES AVEC CIMÉABDOULALYE DIALLO AU/PREMIER ÉTAGE MOIS PLUS 8OMILLES \"0 130MILLES AV 2DOUCHES YOPOUGO CITÉ ABDOULALYE DIAL MAISON À \\ 3PIÈCES 130MILLÈES 2DOUCHES YOPOU CITÉ ABDOULALYE DIA AU PREMIER ÉTAG SMOIS PLUS 80MILL AUPREMIER ÉTAGE 5MOIS PEUS 80MILLES 3PIÈCES 130MILLES 2DOUCHES “Or oUCeS CITÉ ABDOULALYE DIALE MAISONA LOUER UNE 2DOUCHES YOPOUGONI 5MOIS PLUS 80MLLBE | TEL 01031182 CITÉ ABDOULALYE D AU PREMIER ÉTA TEL 0103511828 UCHES YOPOUGON … CITE ABDOULALYE DIALLO SMOIS PLUS 8 ES ON'A LOUER UNE DOULALYE DIALLO U PR EMIER ÉTAGE 1EL 0103118289 2DOUCHES YOPOUGON ! 5MOIS PL",
-  "contacts": [
-   "0103118289",
-   "0103171828",
-   "0108118289"
-  ],
-  "agence": 80000,
-  "source_extraction": "règles + IA",
-  "total_entree": 730000,
-  "publications": 1
- },
- {
-  "id": "tt_7705017571212414229",
-  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7705017571212414229",
-  "plateforme": "TikTok",
-  "auteur": "paul.rochel.loba",
-  "date": "20261106",
-  "thumb": "thumbs/tt_7705017571212414229.jpg",
-  "quartier": "Azito",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 120000,
-  "frais_visite": 5000,
-  "equipements": [],
-  "resume": "Location d'une 3 pièces maison basse à Yopougon Azito carrefour conteneur, 120 000 F, visite 5 000 F, contact [numéro masqué].",
-  "texte": "Mise en location d'une 3 pièces maison basse à 120.000f Lieu: Yopougon azito carrefour conteneur. Visite:5000f Contact:0711489393 #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮 #visibilitésurlesréseauxsociaux #debloquemesvue🥲🙏🏽  On va jamais tomber jamais jamais",
-  "contacts": [
-   "0711489393"
-  ],
-  "precision_lieu": "Azito carrefour conteneur",
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7705085514965110037",
-  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7705085514965110037",
-  "plateforme": "TikTok",
-  "auteur": "paul.rochel.loba",
-  "date": "20261106",
-  "thumb": "thumbs/tt_7705085514965110037.jpg",
-  "quartier": "Niangon",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 150000,
-  "frais_visite": 5000,
-  "equipements": [],
-  "resume": "Location d'une 3 pièces en maison basse à Niangon Super Sonia (Yopougon) à 150 000 F, visite à 5 000 F, très bien placée selon l'annonce.",
-  "texte": "Mise en location d'une 3 pièces à 150.000f maison basse. Lieu: Yopougon niangon super Sonia, très bien placé. Visite:5000f Contact:0711489393 #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮 #visibilitésurlesréseauxsociaux #debloquemesvue🥲🙏🏽 ",
-  "contacts": [
-   "0711489393"
-  ],
-  "precision_lieu": "Niangon Super Sonia",
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7705096561599991061",
-  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7705096561599991061",
-  "plateforme": "TikTok",
-  "auteur": "paul.rochel.loba",
-  "date": "20261106",
-  "thumb": "thumbs/tt_7705096561599991061.jpg",
-  "quartier": "Camp Militaire",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 150000,
-  "frais_visite": 5000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "Location d'un appartement de 3 pièces au 2ème étage à Yopougon, camp militaire vers Dorian, à 150 000 F. Visite à 5 000 F. Contact indiqué dans la légende.",
-  "texte": "Mise en location d'un appartement de 3 pièces à 150.000f au 2ème étage. Lieu: Yopougon camp militaire vers Dorian. Visite:5000f Contact:0711489393 #debloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #immobilierabidjan🇨🇮 #tiktokcotedivoire🇨🇮tiktok225  Si Dieu m'a mis un rêve dans ton cœur Écrile-le, garde-le comme à présent Quoi qu'on dise, protège la vision Avec passion, oh oui Quand tu sais, tu sais de tout ton air Que ce rêve ne vient pas de toi Même si tu ne vois que le contraire Vers ses vers, vers ses vers Vers ses vers, ses vers",
-  "contacts": [
-   "0711489393"
-  ],
-  "precision_lieu": "Camp militaire vers Dorian",
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7705097244101463316",
-  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7705097244101463316",
-  "plateforme": "TikTok",
-  "auteur": "tornabenjaminsoro",
-  "date": "20261106",
-  "thumb": "thumbs/tt_7705097244101463316.jpg",
-  "quartier": "Niangon Lokoa",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 150000,
-  "mois_a_payer": 1,
-  "frais_agence": 100000,
-  "frais_visite": 5000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "Location d'un appartement 3 pièces au 2ème étage à Lokoa Extension, Yopougon, loyer 150 000 F, 1 mois + 100 000 F à payer, reliquat d'1 an, bail tout corps, visite à 5 000 F, contact WhatsApp/appel [numéro masqué].",
-  "texte": "🏠🔥 3 PIÈCES À LOUER – LOKOA EXTENSION 🔥 📍 Yopougon Lokoa Extension 🏢 2ème étage 💰 Loyer : 150.000 F 📋 Conditions : 1 mois + 100.000 F ⏳ Reliquat : 1 AN ✅ SPÉCIAL BAIL TOUT CORPS ✅ ON PEUT VISITER ET VERSER 💯 👀 Visite : 5.000 F 🚨 CHAP CHAP ! ÇA NE DURE PAS ! 📲 WhatsApp ou appel : 07 67 64 46 18 #Yopougon #LokoaExtension #LocationImmobilier #Appartement #3Pieces     Oh ! N'ai eu s'émane à la mâna C'est pas beau qu'on aille, n'aie que au aquejo A ne pas garrir à vana Que la main fiche a ni confidéjo O qui saille un basana O m'aimis si j'ai coque, j'ai quejo Ma nara figue eu a djana Oh ! Dio e doe e um cubo aquejo Mi morga Tu n'sois macha ou c'est apote Diri que t'as de apoco ni posto T'as si j'assime me conso Oh ! J'assime zama T'as m'aimis la mouna",
-  "contacts": [
-   "0767644618"
-  ],
-  "precision_lieu": "Lokoa Extension",
-  "source_extraction": "règles + IA",
-  "total_entree": 250000,
-  "publications": 1
- },
- {
-  "id": "tt_7705100855220981013",
-  "url": "https://www.tiktok.com/@adorateuremmnuel/video/7705100855220981013",
-  "plateforme": "TikTok",
-  "auteur": "adorateuremmnuel",
-  "date": "20261106",
-  "thumb": "thumbs/tt_7705100855220981013.jpg",
-  "quartier": "Bagnon",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 170000,
-  "frais_visite": 5000,
-  "equipements": [
-   "2 balcons",
-   "2 salles d'eau",
-   "aéré",
-   "balcon / terrasse",
-   "cuisine",
-   "plusieurs salles d'eau",
-   "spots lumineux",
-   "store",
-   "étage"
-  ],
-  "resume": "Location d'un 3 pièces au 1er étage à Yopougon Bagnon côté Maroc, loyer 170 000 F négociable à 160 000 F, visite sur rendez-vous 5000 F, agence Sinaï Immobilier.",
-  "texte": "0103831435((WAPSAP)) [[ALOUER]] 3PIECES 170 MLLE NÉGOCIABLE À 160 MLLE YOPOUGON BAGNON CÔTÉ MAROC 🇲🇦 AU 1ER ÉTAGE AVEC :  👉 2 SALLES D’EAUX  👉 2 BALCONS  👉 SPOTE LUMINEUX  👉 STORE  👉 AÉRÉ  ✅ LOYER : 170 MLLE (( Négociable à 160 Mlle  ✅ VISITE SUR RDV : 5000 fR  ☎️ : 0103831435//0706134282 Sinaï immobilier toujours #sinaïimmobiliertoujours #viral  Salut chers tous, c'est Sinaï immobilier du jour, toujours moyen comme moi dans la vraie pupite immobilière. Comme vous le voyez, je suis au Saint-Jean 3 pièces, très beau appartement au niveau des Yopou gampagnons côté Maroc, très beau appartement. Là, nous sommes dans la cuisine bien grand-bièche et bien joli. Il y a vraiment rien à dire avec cette maison-là. Tout est beau, tout est liquide dans la maison, c'est bien placé, le salon, c'est brillant, tout est illuminé dedans. Le loyer est 170 000 francs, on peut négocier le loyer à 160 000 francs. Ici, on est au niveau de la chambre principale. Voici la chambre principale, tout est beau, tout est joli. Voici la chambre principale, bien joli, bien agréable. Voici la chambre visiteuse, la douche de coco, la douche de sang-clon-clon. La chambre des enfants, visiteuse, bien posé, bien cité chez les gens. Bien s'est affaire, bien lumineux, bien propre, il n'y a rien à dire. La maison est accessible, accessible, toute est propre de la maison. Voilà, on attend le plus de votre visite. On peut en plus sortir, maintenant que Brexit la maison. Immobilier toujours, salut chers tous. Sina, immobilier, votre maison est plus proche de vous. DÉPONEERA ENCOMMENARE DISPONIBLES?) ENCOMMENTAIRE: 16:331min DÉRONEREEE EN\\COMMENITAIRE: 16:33 min e DISPONIBLE ??. EN\\COMMENTAIRE 16:33/min DISRONIBLEPA HICOMENMATE f16:85)min D'SRONEALEEE ENCOMMENATE re 33m L nr DÉFONELE EE ENCOMMENTARE 06717126) 16:331min! PÉFONELEEE )MIMENTAIRE DISFONELE 8? ENCONMENTARE OGNeS 1688 mi ERA UN CADRE NOUVEAU ENCOMMENAIRE 16:33]min] 16:5S1min] DISPONIBLE?) ENCMMENATE 16:33]min DSPONELEEE 067726) IMPOGILIER SARL, DISPO",
-  "contacts": [
-   "0103831435",
-   "0706134282"
-  ],
-  "precision_lieu": "Bagnon côté Maroc",
-  "source_extraction": "règles + IA",
-  "total_entree": null,
-  "publications": 1
  }
 ]

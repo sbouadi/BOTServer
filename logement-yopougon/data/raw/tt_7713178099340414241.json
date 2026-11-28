@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713178099340414241",
+ "source_url": "https://www.tiktok.com/@tms.immobilier/video/7713178099340414241",
+ "url": "https://www.tiktok.com/@tms.immobilier/video/7713178099340414241",
+ "platform": "TikTok",
+ "uploader": "tms.immobilier",
+ "upload_date": "20261128",
+ "duration": 103,
+ "description": "Plusieurs portes de 3 portes avec 3 balcons et 3 dwc nouvelle maison à Yopougon batim  Loyer: 220.000 Contact: 05-45-44-96-05 #immobilierabidjan #appartementabidjan #investirenafrique #yopougon🇨🇮 #locationyopougon ",
+ "transcript": "tous, nous sommes toujours à l'impouvant de bâtir, nous sommes à l'appartement de trois pièces, le premier ou le quatrième étage, avec trois balconneaux de deux, trois sables d'eau, un pétable, les douze ou deux sables, deux douze sables, deux mois, paix ou du mâti ou du mâtre gratuit. Le premier mois commence en janvier 2017, voilà, 20 millions de dollars, quoi, après trois pour 30, il y a plus de sables, il y a un stauf, il y a la dix, qui est donc le plus compte. Là, là, il y a plus de x'en-là, là, déjà une heure au-delà, là, C'est pour ça qu'il y a des trombes. Voilà après ça, on peut trouver la première. On peut trouver plus de trombes. On peut avoir une salle d'eau. Voilà. La première chambre. Des banques de protection. Il y a bien de chambres. Toutes les chambres sont au nom. Il y a aussi une pange-garde. La première chambre. On peut voir aussi. Sur le placard. Une chambre. Une chambre. Une spade. Une plètre au loin. Une sable d'eau. Il y a aussi une pile de plafond de la chambre. La dernière chambre. Toutes les chambres sont au nom. Il y a aussi une pile de plafond de la chambre. Merci.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713178099340414241.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": null,
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "balcon",
+   "salle d'eau"
+  ],
+  "resume": "Location d'un appartement de 3 pièces avec balcons et salle d'eau dans une nouvelle maison à Yopougon, loyer annoncé 220 000 F. Contact indiqué : 05-45-44-96-05.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

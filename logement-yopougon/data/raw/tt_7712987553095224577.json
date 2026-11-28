@@ -1,0 +1,43 @@
+{
+ "id": "tt_7712987553095224577",
+ "source_url": "https://www.tiktok.com/@alainzegbehi10/video/7712987553095224577",
+ "url": "https://www.tiktok.com/@alainzegbehi10/video/7712987553095224577",
+ "platform": "TikTok",
+ "uploader": "alainzegbehi10",
+ "upload_date": "20261127",
+ "duration": 57,
+ "description": "Alain zegbehi vous présente une Villa duplex de 6 pièces cité arc-en-ciel  sise à la Riviera Saint Viateur comme suit : - Rez-de-chaussée : un double séjour avec une terrasse, une cuisine avec des rangements, une chambre avec une salle d'eau,  un bureau et des toilettes visiteurs  - 1er étage : une chambre dotée d'un balcon avez une salle d'eau, 2 chambres autonomes - En annexe :un jardin, garage voitures - loyer : 800 000 fcfa visite 10000 Mille infos 0767082208/0501744553",
+ "transcript": "Choisis",
+ "ocr": [],
+ "thumb": "thumbs/tt_7712987553095224577.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": null,
+  "quartier": "Riviera Saint Viateur",
+  "type": "villa",
+  "pieces": 6,
+  "loyer": 800000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": 10000,
+  "equipements": [
+   "double séjour",
+   "terrasse",
+   "cuisine avec rangements",
+   "salle d'eau",
+   "bureau",
+   "toilettes visiteurs",
+   "balcon",
+   "jardin",
+   "garage"
+  ],
+  "resume": "Villa duplex de 6 pièces à la cité Arc-en-ciel, Riviera Saint Viateur, avec double séjour, terrasse, cuisine, plusieurs chambres avec salles d'eau, bureau, jardin et garage. Loyer 800 000 F, frais de visite 10 000 F.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

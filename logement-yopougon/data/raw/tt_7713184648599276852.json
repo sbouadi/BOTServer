@@ -1,0 +1,33 @@
+{
+ "id": "tt_7713184648599276852",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713184648599276852",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713184648599276852",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 132,
+ "description": "🏠 3 PIÈCES À LOUER – YOPOUGON ANANERAIE MAMIE ADJOUA 🔥 📍 Juste à côté de l'église catholique. ✅ 2 DOUCHES + WC 🏢 Du rez-de-chaussée au 4ᵉ étage. 💰 Loyer : 200.000 F CFA 📌 Conditions : 5 mois + 100.000 F 👀 Visite : 5.000 F 📅 En finition, disponibles le 12 décembre. 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 WhatsApp : 0767644618 #Yopougon #Ananeraie #LocationAbidjan #Appartement3Pièces #Immobilier",
+ "transcript": "celle de 200.000, toujours sur le même bâtiment, celle de 200.000 l'eau et vous avez dit ici là, c'est plusieurs appartements de 3 pièces, 180.000 francs 200.000 l'eau, 210.000 et 220.000, voilà celle de 200.000 Ah là, il fait mon entrée Regardez Ah là, là c'est le salon Le salon qui est là, admirez vous-même Admirez vous-même Voilà Le salon qui est là, bien staffé C'est la cuisine Elle chauffe loin Première chambre Elle s'allouche Voilà Avec s'allouche Belle vitre, toujours staffé la chambre Avec un petit balcon Voilà Admirez Belle vitre La chambre toujours Deuxième chambre, voilà s'allouche C'est trop doux, je vais essayer Un petit balcon dans la chambre Voilà, admirez Bonus sur le salon",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713184648599276852.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Ananeraie Mamie Adjoua",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "caution": null,
+  "avance": null,
+  "agence": 100000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "Location d'un appartement 3 pièces à Yopougon Ananeraie Mamie Adjoua, juste à côté de l'église catholique, avec 2 douches et WC, en finition, disponible à partir du 12 décembre. Loyer 200 000 F, 5 mois à payer + 100 000 F d'agence, visite 5 000 F. Contact WhatsApp 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

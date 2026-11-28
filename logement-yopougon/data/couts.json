@@ -462,5 +462,21 @@
    "recherches_web": 0,
    "cout_usd": 0.0229
   }
+ },
+ "2026-11-28": {
+  "recherche": {
+   "appels": 27,
+   "jetons_entree": 473752,
+   "jetons_sortie": 52792,
+   "recherches_web": 35,
+   "cout_usd": 0.4237
+  },
+  "lecture": {
+   "appels": 55,
+   "jetons_entree": 165745,
+   "jetons_sortie": 13165,
+   "recherches_web": 0,
+   "cout_usd": 0.0232
+  }
  }
 }

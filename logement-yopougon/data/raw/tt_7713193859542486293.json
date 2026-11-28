@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713193859542486293",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713193859542486293",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713193859542486293",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 33,
+ "description": "🏠 3 PIÈCES À LOUER À YOPOUGON ANANERAIE MAMIE ADJOUA 🔥 📍 À côté de l'église catholique ✅ 2 DOUCHES + WC 🏢 Du rez-de-chaussée au 4ᵉ étage 💰 Loyer : 200.000 F 📌 Conditions : 5 mois + 100K 👀 Visite : 5.000 F 📅 Disponible le 12 décembre (en finition). 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📲 WhatsApp : 0767644618 #Yopougon #Ananeraie #LocationAbidjan #Immobilier",
+ "transcript": "",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713193859542486293.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Ananeraie Mamie Adjoua",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "caution": null,
+  "avance": null,
+  "agence": 100000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "frais_visite": 5000,
+  "equipements": [
+   "2 douches",
+   "WC"
+  ],
+  "resume": "Location d'un 3 pièces à Yopougon Ananeraie Mamie Adjoua, à côté de l'église catholique, 2 douches + WC, du rez-de-chaussée au 4e étage, loyer 200 000 F, conditions 5 mois + 100 000 F, visite 5 000 F, disponible le 12 décembre (en finition).",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

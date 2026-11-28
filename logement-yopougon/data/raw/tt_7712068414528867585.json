@@ -1,0 +1,36 @@
+{
+ "id": "tt_7712068414528867585",
+ "source_url": "https://www.tiktok.com/@annilove225/video/7712068414528867585",
+ "url": "https://www.tiktok.com/@annilove225/video/7712068414528867585",
+ "platform": "TikTok",
+ "uploader": "annilove225",
+ "upload_date": "20261125",
+ "duration": 55,
+ "description": "Studio 100k Yopougon Niangon nord pharmacie de la cité verte disponible vide au 3eme étage bien placé climatisation et chauffage installé Contact: 0767314212 #studio #maisonalouer #airbnb #yop ",
+ "transcript": "OOOOOOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUOUouou Je suis plutôt le même détecteur de Pépite immobilier Monsieur Joli et Monsieur Ostentine Voilà, au Jason Studio Un léger studio de 100 000 francs Vous voyez, c'est la pleine option Tu as vu le studio, tu as vu qu'il est intéressé, tu viens pas sur uneacie Le studio sont tous 100 cas, c'est la cuisine qui est là Le rébel cuisine est super bien installé C'est super bien failli, c'est absolument reindiquable Voilà, le chou du bâtiment bien calerie bien pro il n'y a absolument rien à dire sécurité garantie 24h 24h il n'y a absolument rien à dire voilà dès que tu payes tu donnes 5 installements de lois émotions voilà la climatisation des gens installés aussi c'est superément bien fait voilà j'ai envie d'intéresser bien pour ton affaire tu m'as rapidement vaché le balcon qui est là un choulis tu joues superément pro il n'y a absolument rien à dire 5 installements tu payes tu donnes j'ai envie d'intéresser appeler les mots dans la description rapidement merci",
+ "ocr": [],
+ "thumb": "thumbs/tt_7712068414528867585.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon nord",
+  "type": "studio",
+  "pieces": null,
+  "loyer": 100000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "climatisation",
+   "chauffage"
+  ],
+  "resume": "Studio à louer à Yopougon Niangon nord, près de la pharmacie de la Cité verte, disponible vide au 3e étage, 100 000 F, climatisation et chauffage installés. Contact 0767314212.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

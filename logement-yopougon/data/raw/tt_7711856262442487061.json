@@ -1,0 +1,36 @@
+{
+ "id": "tt_7711856262442487061",
+ "source_url": "https://www.tiktok.com/@annilove225/video/7711856262442487061",
+ "url": "https://www.tiktok.com/@annilove225/video/7711856262442487061",
+ "platform": "TikTok",
+ "uploader": "annilove225",
+ "upload_date": "20261124",
+ "duration": 45,
+ "description": "Studio 100k disponible vide Yopougon Niangon nord pharmacie de la cité verte bien en bordure chauffe eau et climatisation déjà installé  Contact: 0767314212 #studio #maisonalouer #LOCATIONDEMAISON #maroc #apprtement ",
+ "transcript": "Toujours, toujours le même détecteur des pépites immobilières. Choli studio, il n'y a rien à dire. Le studio qui est là, il y a le choc pour qu'il est installé. Il y a le climatisé qui est installé. La sécurité même, il n'y a rien à dire. Choli battement rose, on dit. Parce qu'il n'y a rien à dire. Le studio est ensemble des francophones. C'est très pop, il n'y a rien à dire. Dès que tu parles, tu te donnes la bouche. C'est très pop, il n'y a rien à dire. Choli plateau. On a un petit salon, c'est très très pop. Sans l'effort sur mon petit pays, tu dois choli, joli battement et à créer la petite. Sans l'effort sur mon petit pays, tu dois sans l'effort mort. Parce que là c'est très pop, il n'y a rien à dire. Dès que tu payes, tu dois. Dès que tu payes, tu dois. Il n'y a rien à dire. Il n'y a rien à dire. Merci et à tout à l'heure.",
+ "ocr": [],
+ "thumb": "thumbs/tt_7711856262442487061.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Niangon nord",
+  "type": "studio",
+  "pieces": 1,
+  "loyer": 100000,
+  "caution": null,
+  "avance": null,
+  "agence": null,
+  "mois_a_payer": null,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "chauffe-eau",
+   "climatisation"
+  ],
+  "resume": "Studio à louer à 100 000 F à Niangon nord (Yopougon), près de la pharmacie de la Cité verte, disponible vide, avec chauffe-eau et climatisation déjà installés. Contact indiqué : 0767314212.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

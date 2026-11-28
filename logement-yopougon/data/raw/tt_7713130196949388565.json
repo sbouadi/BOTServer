@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713130196949388565",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713130196949388565",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713130196949388565",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 61,
+ "description": "🏠 3 PIÈCES DISPONIBLES 🔥 💰 200.000 F / MOIS 🏢 Du 1er au 4e étage ✅ 2 douches ✅ Balcons dans les 2 chambres 📌 Conditions : 5 mois + 100.000 F 🔥 CHAP CHAP ! Ça ne dure pas ! 📞 0767644618 #LocationAbidjan #Yopougon #Appartement #ImmobilierCI",
+ "transcript": "Il est vrai d'être un adversaire Sur le côté quelques-uns m'y refouler Il ferait tout pour nous faire trep Quand tout va même à nos siesses sur qui compter Il est vrai d'être un adversaire Sur le côté quelques-uns m'y refouler 38. C'est pas par la craie, c'est que j'suis bien entouré Tous nos biens sont sous celles et nos exemples de anciens félés J'pensais mon carnet aujourd'hui je passe à la télé J'ai rappé comme son père juste pour honorer mon frère Représentant une oeuf deux, pas mieux, non terre Je regrette un peu les études, j'ai esquivé de peu l'estu Parce que j'avais en 35 heures aujourd'hui je l'ai en 30 minutes Alors on nous en vit, ouais ma passion j'en vit Tu sais que j'suis trop chaud que garantie et l'incendie J'ai trouvé mon plaisir à mettre en musique mon vécu",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713130196949388565.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": null,
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "caution": null,
+  "avance": null,
+  "agence": 100000,
+  "mois_a_payer": 5,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "2 douches",
+   "balcons dans les 2 chambres"
+  ],
+  "resume": "Location d'appartements 3 pièces à Yopougon, du 1er au 4e étage, à 200 000 F par mois, avec 5 mois à payer plus 100 000 F, contact 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}

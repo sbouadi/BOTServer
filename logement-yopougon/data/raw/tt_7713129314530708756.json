@@ -1,0 +1,36 @@
+{
+ "id": "tt_7713129314530708756",
+ "source_url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713129314530708756",
+ "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7713129314530708756",
+ "platform": "TikTok",
+ "uploader": "tornabenjaminsoro",
+ "upload_date": "20261128",
+ "duration": 125,
+ "description": "🔥 YOPOUGON CITÉ MAMIE ADJOUA – VICTOR LOBAD 🏠 Plusieurs 3 pièces disponibles ! ✅ 3 douches et WC ✅ 4 balcons 📅 Habitables le 12 décembre 💰 220.000 F/mois 📌 Conditions : 5 mois + 100.000 F 🔥 CHAP CHAP ! Réservez votre visite ! 📞 0767644618 #Yopougon #LocationAbidjan #Appartement3Pieces #ImmobilierCI #CôteDIvoire",
+ "transcript": "",
+ "ocr": [],
+ "thumb": "thumbs/tt_7713129314530708756.jpg",
+ "llm": {
+  "est_annonce": true,
+  "transaction": "location",
+  "commune": "Yopougon",
+  "quartier": "Cité Mamie Adjoua",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 220000,
+  "caution": null,
+  "avance": null,
+  "agence": 100000,
+  "mois_a_payer": 5,
+  "frais_agence": null,
+  "frais_visite": null,
+  "equipements": [
+   "3 douches et WC",
+   "4 balcons"
+  ],
+  "resume": "Plusieurs 3 pièces à louer à Yopougon Cité Mamie Adjoua, 220 000 F/mois, 5 mois à payer + 100 000 F d'agence, habitables le 12 décembre. Contact 0767644618.",
+  "_model": "claude-haiku-5-5"
+ },
+ "collected_at": "2026-11-28",
+ "origine": "découverte"
+}
