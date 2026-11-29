@@ -56,7 +56,11 @@
   "last_error": "DownloadError: ERROR: [TikTok] 7712541251073035540: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
  },
  "https://www.tiktok.com/@aboufofana0759/video/7713296817164782869": {
-  "tries": 2,
+  "tries": 3,
   "last_error": "DownloadError: ERROR: [TikTok] 7713296817164782869: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+ },
+ "https://www.tiktok.com/@aboufofana0759/video/7713695611236797717": {
+  "tries": 1,
+  "last_error": "DownloadError: ERROR: [TikTok] 7713695611236797717: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
  }
 }
