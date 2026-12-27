@@ -24,6 +24,67 @@
   "publications": 1
  },
  {
+  "id": "tt_7724039849015119105",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7724039849015119105",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261227",
+  "thumb": "thumbs/tt_7724039849015119105.jpg",
+  "quartier": "Azito",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 160000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Mise en location d'un appartement de 3 pièces à 160.000f au 3ème étage. Lieu: Yopougon azito carrefour conteneur. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮 ",
+  "texte": "Mise en location d'un appartement de 3 pièces à 160.000f au 3ème étage. Lieu: Yopougon azito carrefour conteneur. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮  Saga | suuus",
+  "contacts": [
+   "0711489393"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7724083187235769621",
+  "url": "https://www.tiktok.com/@maison.du.bonheur82/video/7724083187235769621",
+  "plateforme": "TikTok",
+  "auteur": "maison.du.bonheur82",
+  "date": "20261227",
+  "thumb": "thumbs/tt_7724083187235769621.jpg",
+  "quartier": "Maroc",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 200000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "equipements": [
+   "garage / parking",
+   "staffé",
+   "balcon / terrasse",
+   "étage"
+  ],
+  "resume": "LOCATION  🎋 YOPOUGON MAROC AROUNA KONE  ✅UN MAGNIFIQUE  APPARTEMENT 3 PIECES BON STANDING  DISPONIBLE STAFFER AU 2EME ETAGE À YOPOUGON MAROC AROUNA KONE  2EME ETAGE 03 SALLES D'EAU ❤️  02 SALON  PARKINGS  BUANDERIE  03 BALCON  AVANT /ARRIERE  ACCÈS FACILE ✅LOYER: 200.000 FR ✅CONDITIONS: 5MOIS+100MILE  CONTACT: 0720363576 & 0170156908#",
+  "texte": "LOCATION  🎋 YOPOUGON MAROC AROUNA KONE  ✅UN MAGNIFIQUE  APPARTEMENT 3 PIECES BON STANDING  DISPONIBLE STAFFER AU 2EME ETAGE À YOPOUGON MAROC AROUNA KONE  2EME ETAGE 03 SALLES D'EAU ❤️  02 SALON  PARKINGS  BUANDERIE  03 BALCON  AVANT /ARRIERE  ACCÈS FACILE ✅LOYER: 200.000 FR ✅CONDITIONS: 5MOIS+100MILE  CONTACT: 0720363576 & 0170156908#",
+  "contacts": [
+   "0720363576",
+   "0170156908"
+  ],
+  "source_extraction": "règles",
+  "total_entree": 1100000,
+  "publications": 3,
+  "autres_liens": [
+   "https://www.tiktok.com/@maison.du.bonheur82/video/7718434091116317972",
+   "https://www.tiktok.com/@maison.du.bonheur82/video/7718127838590717205"
+  ]
+ },
+ {
   "id": "tt_7723540783386610950",
   "url": "https://www.tiktok.com/@paul.rochel.loba/video/7723540783386610950",
   "plateforme": "TikTok",
@@ -3718,39 +3779,6 @@
   "source_extraction": "règles",
   "total_entree": 250000,
   "publications": 1
- },
- {
-  "id": "tt_7718434091116317972",
-  "url": "https://www.tiktok.com/@maison.du.bonheur82/video/7718434091116317972",
-  "plateforme": "TikTok",
-  "auteur": "maison.du.bonheur82",
-  "date": "20261212",
-  "thumb": "thumbs/tt_7718434091116317972.jpg",
-  "quartier": "Maroc",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 200000,
-  "mois_a_payer": 6,
-  "frais_agence": 100000,
-  "equipements": [
-   "carrelé",
-   "balcon / terrasse",
-   "étage"
-  ],
-  "resume": "LOCATION 🎋 YOPOUGON MAROC ANTENNE  ✅ MAGNIFIQUE APPARTENANT 3 PIÈCE BON  STANDING AU  3EME ETAGE EN   DISPONIBLE YOPOUGON MAROC ANTENNE NON LOINS DU RESTAURANT OBV ACCESSIBLE EN BORDU  3EME ETAGE 02 SALLES D'EAU ❤️  02 BALCON  BATIMENT CARRELLER SPOTE LUMINEUX  VIGILE 24/24  BUANDERIE  ACCÈS FACILE ✅LOYER: 200.000 FR ✅CONDITIONS: 6MOIS+100mille  CONTACTS: 0720363576 & 0170156908",
-  "texte": "LOCATION 🎋 YOPOUGON MAROC ANTENNE  ✅ MAGNIFIQUE APPARTENANT 3 PIÈCE BON  STANDING AU  3EME ETAGE EN   DISPONIBLE YOPOUGON MAROC ANTENNE NON LOINS DU RESTAURANT OBV ACCESSIBLE EN BORDU  3EME ETAGE 02 SALLES D'EAU ❤️  02 BALCON  BATIMENT CARRELLER SPOTE LUMINEUX  VIGILE 24/24  BUANDERIE  ACCÈS FACILE ✅LOYER: 200.000 FR ✅CONDITIONS: 6MOIS+100mille  CONTACTS: 0720363576 & 0170156908 J'ai pas pu en profiter je veux un jet lag J'ai pas qu'il ne relaie je ne sais plus Aujourd'hui la famille laisse la vie laisse la faire du lesbian J'ai pas pu en profiter à cause du jet lag J'ai pas pu en profiter je veux un jet lag La vie on s'est devenu mon poids Autest s'est devenu ma plante J'ai du mal à reconnaître ma peur Quand je rentre, quand je rentre La vie on s'est devenu mon poids Autest s'est devenu ma plante J'ai du mal à reconnaître ma peur Quand je rentre La vie on s'est devenu mon poids Autest s'est devenu mon poids La vie on s'est devenu mon poids",
-  "contacts": [
-   "0720363576",
-   "0170156908"
-  ],
-  "source_extraction": "règles",
-  "total_entree": 1300000,
-  "publications": 2,
-  "autres_liens": [
-   "https://www.tiktok.com/@maison.du.bonheur82/video/7718127838590717205"
-  ]
  },
  {
   "id": "tt_7718542470174264596",
