@@ -1,5 +1,300 @@
 [
  {
+  "id": "tt_7724888159833705746",
+  "url": "https://www.tiktok.com/@jean.baptiste.ngu208/video/7724888159833705746",
+  "plateforme": "TikTok",
+  "auteur": "jean.baptiste.ngu208",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7724888159833705746.jpg",
+  "quartier": null,
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": null,
+  "equipements": [],
+  "resume": "#TRÈS TRÈS BELLE MAISON DE 3 PIÈCES AU REZ DE CHAUSSÉ AVEC UNE COUR AVANT, ET 2 DOUCHE WC 📌 Lieu Yop Lokoua  #LOYER 14O.OOO FCFA / MOIS ☎ 0788393888 📞 0575303446 WhatsApp",
+  "texte": "#TRÈS TRÈS BELLE MAISON DE 3 PIÈCES AU REZ DE CHAUSSÉ AVEC UNE COUR AVANT, ET 2 DOUCHE WC 📌 Lieu Yop Lokoua  #LOYER 14O.OOO FCFA / MOIS ☎ 0788393888 📞 0575303446 WhatsApp .org",
+  "contacts": [
+   "0788393888",
+   "0575303446"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null
+ },
+ {
+  "id": "tt_7725002490520931604",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7725002490520931604",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725002490520931604.jpg",
+  "quartier": "Niangon Lokoa",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 120000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Mise en location d'un appartement de 3 pièces à 120.000f en hauteur. Lieu: Yopougon lokoa extension. Visite:5000f Contact:0711489393 #immobilierabidjan🇨🇮 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #ebloquemesvue🥲🙏🏽 #immobilierabidjan ",
+  "texte": "Mise en location d'un appartement de 3 pièces à 120.000f en hauteur. Lieu: Yopougon lokoa extension. Visite:5000f Contact:0711489393 #immobilierabidjan🇨🇮 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #ebloquemesvue🥲🙏🏽 #immobilierabidjan  Saga",
+  "contacts": [
+   "0711489393"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7725031872480300340",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7725031872480300340",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725031872480300340.jpg",
+  "quartier": "Niangon Sud",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 130000,
+  "mois_a_payer": 6,
+  "frais_agence": 80000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "🏠 3 PIÈCES À LOUER 🔥 📍 Yopougon Niangon à droite – Académie, Cité Marine 🏢 2ᵉ étage 💰 Loyer : 130.000 F 📌 Conditions : 6 mois + 80.000 F 🛠️ Travaux à faire 👀 Visite : 5.000 F 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 0767644618 #Yopougon #Niangon #Immobilier #Location #Abidjan",
+  "texte": "🏠 3 PIÈCES À LOUER 🔥 📍 Yopougon Niangon à droite – Académie, Cité Marine 🏢 2ᵉ étage 💰 Loyer : 130.000 F 📌 Conditions : 6 mois + 80.000 F 🛠️ Travaux à faire 👀 Visite : 5.000 F 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 0767644618 #Yopougon #Niangon #Immobilier #Location #Abidjan",
+  "contacts": [
+   "0767644618"
+  ],
+  "source_extraction": "règles",
+  "total_entree": 860000,
+  "publications": 3,
+  "autres_liens": [
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7725032421564992786",
+   "https://www.tiktok.com/@tornabenjaminsoro/video/7720951208688602374"
+  ]
+ },
+ {
+  "id": "tt_7725068453161504020",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7725068453161504020",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725068453161504020.jpg",
+  "quartier": "Bagnon",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 150000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Mise en location d'un appartement de 3 pièces à 150.000f au 3ème étage. Lieu: Yopougon bagnon carrefour lièvre rouge en bordure de route. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #immobilierabidjan🇨🇮 ",
+  "texte": "Mise en location d'un appartement de 3 pièces à 150.000f au 3ème étage. Lieu: Yopougon bagnon carrefour lièvre rouge en bordure de route. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #immobilierabidjan🇨🇮  .org",
+  "contacts": [
+   "0711489393"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7725068624263662854",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7725068624263662854",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725068624263662854.jpg",
+  "quartier": "Niangon Lokoa",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 140000,
+  "mois_a_payer": 5,
+  "frais_agence": 100000,
+  "equipements": [],
+  "resume": "🏠 À LOUER – 3 PIÈCES 📍 Yopougon Lokoa Extension, Carrefour Bawin 🏡 Maison basse 💰 Loyer : 140.000 F 📌 Conditions : 5 mois + 100.000 F ⚠️ Salariés exigés ! 📞 0767644618 🔥 CHAP CHAP ! Premier arrivé, premier servi ! #Location #Yopougon #Lokoa #Immobilier #Abidjan",
+  "texte": "🏠 À LOUER – 3 PIÈCES 📍 Yopougon Lokoa Extension, Carrefour Bawin 🏡 Maison basse 💰 Loyer : 140.000 F 📌 Conditions : 5 mois + 100.000 F ⚠️ Salariés exigés ! 📞 0767644618 🔥 CHAP CHAP ! Premier arrivé, premier servi ! #Location #Yopougon #Lokoa #Immobilier #Abidjan Lord Sky Adachi ta gwanu Mouni saram bada Some shiny clothes up Anyhow we like Mickey be a goodie ” ELA",
+  "contacts": [
+   "0767644618"
+  ],
+  "source_extraction": "règles",
+  "total_entree": 800000,
+  "publications": 1
+ },
+ {
+  "id": "tt_7725076103659785473",
+  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7725076103659785473",
+  "plateforme": "TikTok",
+  "auteur": "paul.rochel.loba",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725076103659785473.jpg",
+  "quartier": "Académie",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 130000,
+  "frais_visite": 5000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "Mise en location d'un appartement de 3 pièces à 130.000f au 2ème étage. Lieu: Yopougon académie cité marine. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #immobilierabidjan🇨🇮 ",
+  "texte": "Mise en location d'un appartement de 3 pièces à 130.000f au 2ème étage. Lieu: Yopougon académie cité marine. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux #immobilierabidjan🇨🇮  .org",
+  "contacts": [
+   "0711489393"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 4,
+  "autres_liens": [
+   "https://www.tiktok.com/@paul.rochel.loba/video/7723540783386610950",
+   "https://www.tiktok.com/@paul.rochel.loba/video/7722440603296042260",
+   "https://www.tiktok.com/@paul.rochel.loba/video/7719843886994181428"
+  ]
+ },
+ {
+  "id": "tt_7725088683023437108",
+  "url": "https://www.tiktok.com/@annilove225/video/7725088683023437108",
+  "plateforme": "TikTok",
+  "auteur": "annilove225",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725088683023437108.jpg",
+  "quartier": "Académie",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 180000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "03 pièces 180k Yopougon académie fin goudron disponible vide au 1er étage bien placé en bordure  Contact: 0767314212 #maison #maisonalouer #appatement #immobilierdeluxe #offreimmobilier ",
+  "texte": "03 pièces 180k Yopougon académie fin goudron disponible vide au 1er étage bien placé en bordure  Contact: 0767314212 #maison #maisonalouer #appatement #immobilierdeluxe #offreimmobilier  Le même détecteur des pépites immobiliers Monsieur Jolie maison, monsieur appartement full option Monsieur Femme Odomi, monsieur Yersomeil, monsieur Turo de Chouves Jolie appartement de type pour un pièce parce que la maison qui a été récetive bien pensée rapidement sur le premier étage parce que la maison qui est la très belle maison bien placée un bord du je ne veux pas qu'il y ait beaucoup d'académies fin Goudron, juste à fin Goudron parce que l'appartement qui est là c'est super bien fait il n'y a absolument rien à dire il n'y a absolument rien à dire, bien placé pour troisième étage 184, le loyer mensuel 184, le loyer mensuel c'est au premier étage, une région de trucs qui ne dit pas t'as envie de t'intéresser, tu viens prendre ça rapidement rapidement, rapide, ça ne va pas durer c'est la chambre principale qui est là très très grande chambre principale, on va mettre des trois places il n'y a absolument rien à dire dès que tu payes, tu dors dès que tu payes, tu dors donc ça tu ne pas t'as envie d'intéresser appeler numéro en description rapidement merci PACZZ A2 SD @ ES Pod A",
+  "contacts": [
+   "0767314212"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 2,
+  "autres_liens": [
+   "https://www.tiktok.com/@annilove225/video/7719476891073219841"
+  ]
+ },
+ {
+  "id": "tt_7725099599685291316",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7725099599685291316",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725099599685291316.jpg",
+  "quartier": "Maroc",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 170000,
+  "equipements": [],
+  "resume": "À LOUER 3 PIÈCES MAISON BASSE 🏠 📍 Yopougon Maroc Saint-Pierre Marie 🔨 En pleine rénovation 📅 Habitable en février  💰 Loyer : 170.000 F 👀 Visite possible à tout moment ! 📞 WhatsApp ou appel 0767644618",
+  "texte": "À LOUER 3 PIÈCES MAISON BASSE 🏠 📍 Yopougon Maroc Saint-Pierre Marie 🔨 En pleine rénovation 📅 Habitable en février  💰 Loyer : 170.000 F 👀 Visite possible à tout moment ! 📞 WhatsApp ou appel 0767644618 M'a bien aimé oh M'a aimé On sait pas de l'évé",
+  "contacts": [
+   "0767644618"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7725105532394114356",
+  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7725105532394114356",
+  "plateforme": "TikTok",
+  "auteur": "tornabenjaminsoro",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725105532394114356.jpg",
+  "quartier": "Niangon Lokoa",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 120000,
+  "mois_a_payer": 6,
+  "frais_agence": 70000,
+  "frais_visite": 5000,
+  "equipements": [],
+  "resume": "🏠 3 PIÈCES À LOUER – 120.000 F 🔥 📍 Yopougon Lokoa Carrefour Amigo 🚿 3 DWC – Rez-de-chaussée  📌 Conditions : 6 mois + 70.000 F  👀 Visite : 5.000 F 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 0767644618 #LocationImmobiliere #Yopougon #Lokoa #CarrefourAmigo #AppartementALouer  ",
+  "texte": "🏠 3 PIÈCES À LOUER – 120.000 F 🔥 📍 Yopougon Lokoa Carrefour Amigo 🚿 3 DWC – Rez-de-chaussée  📌 Conditions : 6 mois + 70.000 F  👀 Visite : 5.000 F 🔥 CHAP CHAP ! Premier arrivé, premier servi ! 📞 0767644618 #LocationImmobiliere #Yopougon #Lokoa #CarrefourAmigo #AppartementALouer  ",
+  "contacts": [
+   "0767644618"
+  ],
+  "source_extraction": "règles",
+  "total_entree": 790000,
+  "publications": 1
+ },
+ {
+  "id": "tt_7725105990621842709",
+  "url": "https://www.tiktok.com/@le.bon.coin_immobilier/video/7725105990621842709",
+  "plateforme": "TikTok",
+  "auteur": "le.bon.coin_immobilier",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725105990621842709.jpg",
+  "quartier": "Agbayaté",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 150000,
+  "equipements": [
+   "étage"
+  ],
+  "resume": "A louer ( disponible)  Un appartement de 03 pièces avec 02 DWC, situé au 1er étage à Yopougon Agbayaté, carrefour Maison Blanche. Loyer : 150 000 F CFA Intéressé(e) ? Contactez-nous dès maintenant pour plus d’informations ou pour organiser une visite ! ☎️ • Téléphone : 07 08 21 80 78 ☎️ • WhatsApp : 05 04 19 54 83 ☎️ • Autre numéro : 01 01 95 08 90 Rejoignez-nous sur Telegram pour plus d’offres : ",
+  "texte": "A louer ( disponible)  Un appartement de 03 pièces avec 02 DWC, situé au 1er étage à Yopougon Agbayaté, carrefour Maison Blanche. Loyer : 150 000 F CFA Intéressé(e) ? Contactez-nous dès maintenant pour plus d’informations ou pour organiser une visite ! ☎️ • Téléphone : 07 08 21 80 78 ☎️ • WhatsApp : 05 04 19 54 83 ☎️ • Autre numéro : 01 01 95 08 90 Rejoignez-nous sur Telegram pour plus d’offres : https://t.me/le_bon_coin_immobilier LE BON COIN IMMOBILIER & ASSOCIÉS 1:25 0708218078 /5oMSLAS / 11850890 Date de publication: décembre 2026 IMMOBILIER & ASSOCI! 1:25 0708218078 SOS /I01850890 Date de publication: 30 Disponible ? Réponse en Mat mcneehe D APOCER NS commentaire MOBILIER & ASSOCIÉS 5 0708218078 / OSO4OSLES / 0101950800 Disponible ? Réponse en } commentaire : IMMOBILIER & AOC 225 OVOEABOTS / SOMOSAES, IMOBILIER & ASSOCIÉS 5 0708218078 / OSO4OSLES / 0101950860 LE BON & ASSOCIÉS 5 0708218078 / SOS LES 5 0708218078 / OSO4ESLES / 0101950860 MONS 2 _. ÉS IMMOBILIER & ASSOCI: 1m:225 0708718078 /SoMSLAS /OIOI950890 | Disponible ? Réponse en LE BON & mmsocrs 1225 0708718078 /0SoMeSLa, LE BON & mmoors 12078 0544, 1:25 0708218078 /OSO49S4ES / IOI950890 one hn 2 Ces 25 OPOEABOTE, LEBON & ASSOCIÉS 5 0708218078 / OSO4SSLES / 0101950800 BILIER & ASSOCIÉS = ves4as oo: 1m:225 0708718078 /5oMSLS / 0101850890 LE BON & asocrs LE BON & Crae= 1-25 0708218078 /050418S4GS / 0101950890 décembre 2026 [ OP081B078 | OSOLISSAGE 0101950890 LEBON & AOC\" décembre 2026 & IMMOBILIER & ASSOCIÉ 18:25 0708218078 /OSO49SLES / 1019508090 décembre 2026 Œ « décembre 2026 | « LEBON COIN 1:225 0708718078 /SoMSLS / 11850890 5 OOBBO78 | OSOLISSAGE / O1ON 1:25 0708718078 /SoMOSLAS / IOI850890 M:225 0708218078 / 0504195488 / 0101950800 OPOEZBOTE / OSOLISAES NOK LEB ON COIN Mgr qua & ASSOCIÉS 9548 /0101950890 MOBILIER & ASSO! Vs 5 GPO 218078 | OSOLSSAGE 0 1-25 0708218078 /0504195488 / 0101950860 Date de publicati D8218078 /OSOLOSAGS n LE BON COIN __… IMMOBILIER & ASSOCIÉS OPOBAECIE | OSOMSLES /OI9SO89O MOBI",
+  "contacts": [
+   "0708218078",
+   "0504195483",
+   "0101950890"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
+  "id": "tt_7725123047069355303",
+  "url": "https://www.tiktok.com/@promoteur_immobilier225/video/7725123047069355303",
+  "plateforme": "TikTok",
+  "auteur": "promoteur_immobilier225",
+  "date": "20261230",
+  "thumb": "thumbs/tt_7725123047069355303.jpg",
+  "quartier": "Académie",
+  "yopougon": true,
+  "transaction": "location",
+  "type": "3 pièces",
+  "pieces": 3,
+  "loyer": 170000,
+  "equipements": [
+   "cuisine",
+   "balcon / terrasse",
+   "étage",
+   "neuf"
+  ],
+  "resume": "170.000 BAIL TOUT CORPS et HABITATION 3pieces 3dwc nouvelle construction du 1ier au 3ieme YOPOUGON ACADEMIE DIOP DERNIÈRE BOUTIQUE Apel/wattsapp: 0143378277 #yopougon #gbairai_qui_est_doux_la #debloquemesvues #abidjan_tiktok #alouer ",
+  "texte": "170.000 BAIL TOUT CORPS et HABITATION 3pieces 3dwc nouvelle construction du 1ier au 3ieme YOPOUGON ACADEMIE DIOP DERNIÈRE BOUTIQUE Apel/wattsapp: 0143378277 #yopougon #gbairai_qui_est_doux_la #debloquemesvues #abidjan_tiktok #alouer  Bonjour, tonton, maison, la pote, des choules, les sons qui paient pas. Sur le niveau de Yopugon, Maron, Yopugon, Nyangon, l'académie Diop, dernier boutique dans une 3 pièces de nouvelles pensions jamais habitées, vous voyez. C'est le salon que j'ai filmé avec la salle à manger. Voilà, une très grande 3 pièces de nouvelles pensions jamais habitées ici. Tout passe, bypass, bypass ici, au 3ème étage. C'est du 1er ou 3ème étage, vous voyez. Voici la cuisine. La cuisine est très grande, bien stafée et elle est assortie au du balcon. Vous voyez, avec bien des vis. Je vais maintenant vers le chambre. Voici les toilettes de visiteurs. Et là, c'est une chambre, toutes les chambres sont contenues. Alors, ça, c'est chambre visiteuse. Yopugon, l'académie Diop, dernier boutique. Oui, c'est la chambre, une grande chambre. Tonton, maison, toujours. Oui, nouvelles pensions jamais habitées, bien propres. Rien n'a dit juste là que elles ont. Et là, c'est la chambre principale. C'est la chambre principale, c'est bien grand. Oui, elle est grande. Voilà, c'est une nouvelle pensions. Bien stafée, 3 pièces, 3, 2, 3 visiteurs. Voilà, du premier ou troisième étage. Tonton, maison, toujours. Pour l'académie Diop, dernier boutique. N'hésitez pas de vous abonner. Rater des pépites de Tonton, maison. Bonne nuit sur le salon, maintenant. Salon, vous voyez. Voilà, et salamangé. Tonton, maison, toujours. Merci, abonne-toi. Ent ÿ INT à",
+  "contacts": [
+   "0143378277"
+  ],
+  "source_extraction": "règles",
+  "total_entree": null,
+  "publications": 1
+ },
+ {
   "id": "tt_7724617107962367238",
   "url": "https://www.tiktok.com/@paul.rochel.loba/video/7724617107962367238",
   "plateforme": "TikTok",
@@ -666,34 +961,6 @@
   "source_extraction": "règles",
   "total_entree": null,
   "publications": 1
- },
- {
-  "id": "tt_7723540783386610950",
-  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7723540783386610950",
-  "plateforme": "TikTok",
-  "auteur": "paul.rochel.loba",
-  "date": "20261226",
-  "thumb": "thumbs/tt_7723540783386610950.jpg",
-  "quartier": "Académie",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 130000,
-  "frais_visite": 5000,
-  "equipements": [],
-  "resume": "Mise en location d'une maison basse de 3 pièces nouvelles constructions à 130.000f Lieu: Yopougon académie Diop dernière boutique. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮 ",
-  "texte": "Mise en location d'une maison basse de 3 pièces nouvelles constructions à 130.000f Lieu: Yopougon académie Diop dernière boutique. Visite:5000f Contact:0711489393 #immobilierabidjan #ebloquemesvue🥲🙏🏽 #visibilitésurlesréseauxsociaux #tiktokcotedivoire🇨🇮tiktok225 #immobilierabidjan🇨🇮  C'est meilleur pour d'après... recro © pop10 LIL) © por 10 © POP 10 recno © par 10 Ni RAP © PDP 10 4 LALIE PL",
-  "contacts": [
-   "0711489393"
-  ],
-  "source_extraction": "règles",
-  "total_entree": null,
-  "publications": 3,
-  "autres_liens": [
-   "https://www.tiktok.com/@paul.rochel.loba/video/7722440603296042260",
-   "https://www.tiktok.com/@paul.rochel.loba/video/7719843886994181428"
-  ]
  },
  {
   "id": "tt_7723561588556369173",
@@ -2423,32 +2690,6 @@
   "publications": 1
  },
  {
-  "id": "tt_7720951208688602374",
-  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7720951208688602374",
-  "plateforme": "TikTok",
-  "auteur": "tornabenjaminsoro",
-  "date": "20261219",
-  "thumb": "thumbs/tt_7720951208688602374.jpg",
-  "quartier": "Niangon Sud",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 130000,
-  "mois_a_payer": 6,
-  "frais_agence": 80000,
-  "frais_visite": 5000,
-  "equipements": [],
-  "resume": "🏠🔥 3 PIÈCES À LOUER 📍 Yopougon Niangon à droite, Lokoa Carrefour Amigo chez les Prêtres ✨ 2 DWC 💰 Loyer : 130.000 F  📋 Condition : 6 mois + 80.000 F  👀 Visite : 5.000 F 📞 0767644618 #Yopougon #Niangon #Lokoa #ImmobilierAbidjan #AppartementALouer  ",
-  "texte": "🏠🔥 3 PIÈCES À LOUER 📍 Yopougon Niangon à droite, Lokoa Carrefour Amigo chez les Prêtres ✨ 2 DWC 💰 Loyer : 130.000 F  📋 Condition : 6 mois + 80.000 F  👀 Visite : 5.000 F 📞 0767644618 #Yopougon #Niangon #Lokoa #ImmobilierAbidjan #AppartementALouer  ",
-  "contacts": [
-   "0767644618"
-  ],
-  "source_extraction": "règles",
-  "total_entree": 860000,
-  "publications": 1
- },
- {
   "id": "tt_7720966402127007028",
   "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7720966402127007028",
   "plateforme": "TikTok",
@@ -3503,31 +3744,6 @@
   "contacts": [
    "0767082208",
    "0501744553"
-  ],
-  "source_extraction": "règles",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7719476891073219841",
-  "url": "https://www.tiktok.com/@annilove225/video/7719476891073219841",
-  "plateforme": "TikTok",
-  "auteur": "annilove225",
-  "date": "20261215",
-  "thumb": "thumbs/tt_7719476891073219841.jpg",
-  "quartier": "Académie",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 180000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "03 pièces 180k Yopougon académie carrefour fin goudron non loi. Du collège Vincent le leader bien placé en bordure de route principale disponible vide au 1er étage  Contact: 0767314212 #maisonalouer #appartement #standing #immobilier #locationimmobiliere ",
-  "texte": "03 pièces 180k Yopougon académie carrefour fin goudron non loi. Du collège Vincent le leader bien placé en bordure de route principale disponible vide au 1er étage  Contact: 0767314212 #maisonalouer #appartement #standing #immobilier #locationimmobiliere  Oh, le même détecteur des pépites immobilières et jolis appartements de type 3. Vient quand même votre appartement rapidement. Le grand salon comme jamais. la maison et là tu as vu t'intéresser tu viens pour ton appartement grand salon comme jamais grand salon comme jamais grand salon comme jamais la chambre des enfants voilà c'est super bien absolument inati d'ailleurs j'ai peint du dos c'est au premier étage il faut qu'on accadémie fin bouton il faut qu'on accadémie fin bouton c'est au premier étage bien placardier absolument inati absolument inati douche visiteur douche des enfants ça c'est là c'est au milieu là là j'ai pas douche la chambre principale ou à la chambre plaitre la voeve ou à votre avis t'intéresser tu viens pour ton appartement grand salon principal c'est la chambre principale c'est très très très grand il n'y a absolument rien à dire donc t'as envie d'intéresser appelle rapidement rapide numéro ma description merci à. Tor le \"4",
-  "contacts": [
-   "0767314212"
   ],
   "source_extraction": "règles",
   "total_entree": null,
@@ -4649,133 +4865,5 @@
   ],
   "source_extraction": "règles",
   "total_entree": null
- },
- {
-  "id": "tt_7716845246411410709",
-  "url": "https://www.tiktok.com/@paul.rochel.loba/video/7716845246411410709",
-  "plateforme": "TikTok",
-  "auteur": "paul.rochel.loba",
-  "date": "20261208",
-  "thumb": "thumbs/tt_7716845246411410709.jpg",
-  "quartier": "Niangon Lokoa",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 100000,
-  "frais_visite": 5000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "Mise en location d'un appartement de 3 pièces à 100.000f au au 2ème étage. Lieu: Yopougon lokoa extension, maison blanche  Visite:5000 Contact: 0711489393 #ebloquemesvue🥲🙏🏽 #debloquemesvue🥲🙏🏽 #immobilierabidjan🇨🇮 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux ",
-  "texte": "Mise en location d'un appartement de 3 pièces à 100.000f au au 2ème étage. Lieu: Yopougon lokoa extension, maison blanche  Visite:5000 Contact: 0711489393 #ebloquemesvue🥲🙏🏽 #debloquemesvue🥲🙏🏽 #immobilierabidjan🇨🇮 #tiktokcotedivoire🇨🇮tiktok225 #visibilitésurlesréseauxsociaux  J'suis encore toute ma tristesse Le Dieu qui change la détresse",
-  "contacts": [
-   "0711489393"
-  ],
-  "source_extraction": "règles",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7716904205230804230",
-  "url": "https://www.tiktok.com/@alainzegbehi10/video/7716904205230804230",
-  "plateforme": "TikTok",
-  "auteur": "alainzegbehi10",
-  "date": "20261208",
-  "thumb": "thumbs/tt_7716904205230804230.jpg",
-  "quartier": "Ananeraie",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 140000,
-  "frais_visite": 5000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "Alain zegbehi vous présente une 3 pièces 140 mille au deuxième étage yopougon ananeraie antenne visite 5000 mille infos 0767082208/0501744553",
-  "texte": "Alain zegbehi vous présente une 3 pièces 140 mille au deuxième étage yopougon ananeraie antenne visite 5000 mille infos 0767082208/0501744553 Ok, salut salut, c'est Alizé Bayou et Mabuse Eviteur, je vous présente ici une 3 pièces 148 au deuxième étage. Voilà, Yopukon, Ananere, Antenne, le boudou de voie, Burukom, l'application, regardez. Vous voyez, 5 000 de loyer, Yopukon, Ananere, Antenne, voici le salon, vous voyez. Ça c'est un budget anti-hatté. Voilà, regardez, voici le salon, voilà, c'est un boudou de voie, Ananere, Antenne, Burukom, habitation, pas 140 000 de loyer. Voilà, regardez, voici le boudou de voie. Voilà. Voilà ça. 140 000 de loyer, voilà, les gars, il y a le travail à faire parce que à tout le monde, c'est une douche. Voilà, c'est une douche. Le propriétaire dit, il va faire, lui, lui, lui, il va faire, il va faire des douches. Voilà, il va modifier, il va faire des douches. La modification son à sa charge, voilà. C'est pas vous qui devez faire, regardez, la chambre. Ici, on va mettre une porte ici, faire sortir. Voilà, une douche ici de la chambre principale, ici, il y a de la chambre principale, vous voyez. C'est 140 000 budget anti-hatté. Hatté, 140 000. Voilà, regardez, voici la chambre des enfants ici. 140 000 de loyer, 140 000 de loyer. Voilà, il y a les travaux à faire, il y a les travaux à faire. Voilà, Yopukon, Ananere, Antenne, voici le salon. Allez, vous voyez, toujours votre M à sa vitesse, mais si, donnez votre vie à Jésus.",
-  "contacts": [
-   "0767082208",
-   "0501744553"
-  ],
-  "source_extraction": "règles",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7716944072329465108",
-  "url": "https://www.tiktok.com/@tornabenjaminsoro/video/7716944072329465108",
-  "plateforme": "TikTok",
-  "auteur": "tornabenjaminsoro",
-  "date": "20261208",
-  "thumb": "thumbs/tt_7716944072329465108.jpg",
-  "quartier": "Niangon Sud",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 120000,
-  "mois_a_payer": 6,
-  "frais_agence": 80000,
-  "equipements": [
-   "étage"
-  ],
-  "resume": "🏠 3 PIÈCES À LOUER 🔥 📍 Yopougon Niangon à droite, Lokoa Amigo chez les Prêtres 🏢 1er étage 💰 120.000 F 📌 6 mois + 80.000 F 📲 WhatsApp : 0767644618 🔥 CHAP CHAP ! PREMIER ARRIVÉ, PREMIER SERVI ! #Yopougon #Niangon #Location #Immobilier",
-  "texte": "🏠 3 PIÈCES À LOUER 🔥 📍 Yopougon Niangon à droite, Lokoa Amigo chez les Prêtres 🏢 1er étage 💰 120.000 F 📌 6 mois + 80.000 F 📲 WhatsApp : 0767644618 🔥 CHAP CHAP ! PREMIER ARRIVÉ, PREMIER SERVI ! #Yopougon #Niangon #Location #Immobilier MIRE",
-  "contacts": [
-   "0767644618"
-  ],
-  "source_extraction": "règles",
-  "total_entree": 800000,
-  "publications": 1
- },
- {
-  "id": "tt_7716975046081793287",
-  "url": "https://www.tiktok.com/@bishop027immobilier/video/7716975046081793287",
-  "plateforme": "TikTok",
-  "auteur": "bishop027immobilier",
-  "date": "20261208",
-  "thumb": "thumbs/tt_7716975046081793287.jpg",
-  "quartier": "Ananeraie",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 140000,
-  "equipements": [
-   "cuisine",
-   "balcon / terrasse",
-   "étage"
-  ],
-  "resume": "YOPOUGON ANANERAIE UNE BELLE 3 PIÈCES 140 K AU 2E ETAGE AVEC 2DWC ET BALCON JUSTE PRÊT DE LA GRANDE VOIE  INTERRESSE APPEL  CONTACT 0787407535 #maison #immobilierabidjan #appartementalouer #maisonalouer ",
-  "texte": "YOPOUGON ANANERAIE UNE BELLE 3 PIÈCES 140 K AU 2E ETAGE AVEC 2DWC ET BALCON JUSTE PRÊT DE LA GRANDE VOIE  INTERRESSE APPEL  CONTACT 0787407535 #maison #immobilierabidjan #appartementalouer #maisonalouer  Fouaah ! Toi dis moi c'est moi D'Az... J'en suis le soir ? Vichopte qui m'a mis des... Monsieur le détecteur des jolies maisons sans esprit Waouh je suis dans une 3 pièces Au niveau de Yopoukon, on a des rêves Avec Balkon, avec deux douches Regardez vous même la 3 pièces Waouh on va serrer la cuisine qui est là Où va y cuisiner la placardée C'est bien chicant C'est une 3 pièces de 142... 142, regardez le salon Wow mais on est propres. Regardez ici. Regardez tout ça sur le salon. Regardez le balcon. Voilà. Regardez c'est non loin de la voie. Voici la grande voie, voici la maison. Un pas seulement de la voie. Wow avec deux douches. C'est le cadeau de fin d'année. Regardez comment la chambre mais enfin. Très belle maison. Interessé, ça va pas durer. Ne dites pas que le bichot. Il est appelé. Demain on ne va pas trouver ça. Donc appellez, appellez-moi si vous êtes intéressé. Voici la chambre principale. Regardez vous-même. Waouh, 140 carres. 140 carres. Voilà, 140 carres. Interessé, appellez. Très bienvenue, premier service. Ça va pas durer. Ça va pas durer. N'oubliez pas de vous abonner. De mettre le coeur, de partager sur ceux. On est votre vie à Jésus les gars. C'est important.",
-  "contacts": [
-   "0787407535"
-  ],
-  "source_extraction": "règles",
-  "total_entree": null,
-  "publications": 1
- },
- {
-  "id": "tt_7717020980736003346",
-  "url": "https://www.tiktok.com/@fofanaimmobilier2/video/7717020980736003346",
-  "plateforme": "TikTok",
-  "auteur": "fofanaimmobilier2",
-  "date": "20261208",
-  "thumb": "thumbs/tt_7717020980736003346.jpg",
-  "quartier": "Maroc",
-  "yopougon": true,
-  "transaction": "location",
-  "type": "3 pièces",
-  "pieces": 3,
-  "loyer": 951000,
-  "equipements": [],
-  "resume": "Magnifique 🤩 deux chambres salon disponible à Yopougon Maroc 🇲🇦 juste derrière la Phamacie maty disponible ",
-  "texte": "Magnifique 🤩 deux chambres salon disponible à Yopougon Maroc 🇲🇦 juste derrière la Phamacie maty disponible  Magnifique deux, chambre/salon) YopougonMaroc disponible, chambre/salon Nopougon Maroc, disponible Whatsapp] unique z 2 05/03193/69130 | Magnifique deux Chambre salon Yopougon Mc Maroc) E Whatsappuniquement: 05103193/6930 Whatsapp uniqu 205030369050. Magnifique à [eux] Yopougon Maroc disponible : Chambresalons Yopougon Maroc. CEDOUIP Magnifique deux 2 chambresalon disponible ? Magnifique deux @ chambre Whatsappuniq Magnifique deuxl2 chambre;salon Whatsapp uniq MRC rambresaton] nl MopougonMar0c EME \\ A GiSponible \\ »7» Magnifique deux{2 ne Terra lee DU yet\" sc,” gd” rJ ET h 1 LES L . L va | l Wan re, L d 95'000frEe 95;000fr. Whatsapp Whatsappluniquement: D ES LOL salon aroc 951000fr. Amois) nsppunquement: METrEnsS CRE Rp OAI E I e chambre/saton MopougonMaroc chambresSsalon AWhatsapp Magnifique deux2 isponible 5100 057031936950 Lo: 0001 2e (\\ \\ \\ b | Yopougon Maroc. nibI À a(Sapp uniquement 5 0503:93/69)30 ible® Yopougon/Maroc poni Magnifique deux) Magnifique, disponible LRQ niqu Pan ?, (LES Marsa ph) CHERE 05103103 60500 CRE p CR dÙ salon nt ORRRE",
-  "contacts": [],
-  "source_extraction": "règles",
-  "total_entree": null,
-  "publications": 1
  }
 ]
